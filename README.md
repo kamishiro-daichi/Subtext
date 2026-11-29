@@ -2,7 +2,9 @@
 
 **Missed sounds mean lost key words. Subtext listens on your device and keeps them in view: times, places, amounts, a "not".** It also offers replies you can say, so a dropped sound is less likely to break the conversation.
 
-Built for the [Firebase Hybrid AI Hackathon](https://firebasehybridaihackathon.devpost.com/). Web (Chrome) app. Open source, Apache-2.0. Live: https://subtext.subtext-hack.workers.dev
+[![License](https://img.shields.io/badge/license-Apache--2.0-0e3a47)](LICENSE) [![Live](https://img.shields.io/badge/live-subtext.subtext--hack.workers.dev-ffe14f)](https://subtext.subtext-hack.workers.dev) ![Firebase AI Logic](https://img.shields.io/badge/Firebase%20AI%20Logic-Gemini%20Nano-0e3a47)
+
+Built for the [Firebase Hybrid AI Hackathon](https://firebasehybridaihackathon.devpost.com/). Web (Chrome) app. Open source.
 
 ![Subtext start screen](docs/images/02-start.png)
 
@@ -22,6 +24,20 @@ When the speaker says "the midterm has been moved to room 204, not the main hall
 Nothing is counted or scored. In the video and conversation modes nothing is stored: the list lives on the screen.
 
 ![Conversation replies](docs/images/03-conversation-replies.png)
+
+## Repository layout
+
+| Path | What is in it |
+| --- | --- |
+| [`src/interpret`](src/interpret) | Follow a video or a conversation: keep list, fixed places, recent words, replies, tab sound |
+| [`src/rules`](src/rules) | English and Japanese rules that find negations, changes, times, days, amounts and requests |
+| [`src/ai`](src/ai) | Firebase AI Logic, the on-device guard, routing, redaction and checks on model output |
+| [`src/speech`](src/speech) | On-device speech recognition |
+| [`src/model`](src/model), [`src/twin`](src/twin) | The listener model that decides how much help to show |
+| [`src/practice`](src/practice), [`src/demo`](src/demo) | The recorded practice conversation with three fictional speakers |
+| [`data`](data) | Dictionary of expressions, and the labelled sentences used to test the rules |
+| [`tests`](tests), [`e2e`](e2e) | Unit tests and end-to-end browser tests at desktop and phone widths |
+| [`docs`](docs) | System model, setup, responsible use, evaluation |
 
 ## Technology
 
@@ -61,6 +77,15 @@ Nothing is counted or scored. In the video and conversation modes nothing is sto
 | Audio | Never stored or sent in the deployed build. |
 
 Flowcharts of the pipeline, its states and the trust boundary are in [docs/SYSTEM_MODEL.md](docs/SYSTEM_MODEL.md).
+
+## Design choices
+
+1. **Rules decide, the model only rephrases.** What is kept comes from deterministic rules. A model can reword a line, and its answer is shown only if every time, day and amount matches what was said.
+2. **An item stays where it first appeared.** Kept items go to 3 to 5 fixed places. Nothing slides or reorders while the talk goes on, so the eye can return to the same spot.
+3. **Missed a word? Ask for the last six seconds.** **What word?** lists recent words newest first, from memory only, and clears them after 30 seconds.
+4. **The device is checked before any model is called.** `LanguageModel.availability()` must say the model is available, otherwise only rules run. Any result marked `in_cloud` is discarded on the private path.
+5. **Replies use only what was said.** A read-back repeats the time, day or amount in the speaker's own words, and a correction shows the new value beside the old one.
+6. **Nothing is stored, nothing is scored.** The list lives on the screen. There is no score, rank or comparison with other people.
 
 ## How Firebase AI Logic is used
 
