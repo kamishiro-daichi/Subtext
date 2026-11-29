@@ -1,42 +1,47 @@
 # Subtext
 
-Subtext helps you follow fast conversation when American English is your second language. It shows the last two lines of speech, highlights a changed detail and gives you a question you can ask in your own voice. Afterward, you can keep a memo of what people agreed. The listener model and real meeting words stay on your device.
+**Missed sounds mean lost key words. Subtext listens on your device and keeps them in view: times, places, amounts, a "not".** It also offers replies you can say, so a dropped sound is less likely to break the conversation.
 
-Subtext is an open-source static PWA for the Firebase Hybrid AI Hackathon. It uses Firebase AI Logic, App Check and Remote Config.
+Built for the [Firebase Hybrid AI Hackathon](https://firebasehybridaihackathon.devpost.com/). Web (Chrome) app. Open source, Apache-2.0. Live: https://subtext.subtext-hack.workers.dev
 
-## Who it is for
+![Keep list](docs/images/01-keep-list.png)
 
-A colleague says “I will see if I can make it.” You know the words, but do you count them in for dinner? Studies of second-language English listeners distinguish understanding an indirect refusal or opinion from knowing its vocabulary. In one study, learners became quicker at interpreting implied meaning while their accuracy changed little. Subtext puts a short possible meaning beside the phrase while there is still time to ask. [Pragmatic comprehension study](https://www.cambridge.org/core/journals/studies-in-second-language-acquisition/article/role-of-learning-environment-in-the-development-of-pragmatic-comprehension/46D374BA07F69B14B78374205AB2233E)
+## What it does
 
-In conversations across 12 languages, listeners asked a speaker to repeat or clarify something about once every 1.4 minutes. They tended to ask the most specific question they could, so Subtext offers wording for a detail you can confirm or a part you want to hear again. [Dingemanse et al., 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4573759/)
+When the speaker says "the midterm has been moved to room 204, not the main hall", two items stay on your screen after the sound is gone: **has been moved to room 204** and **not the main hall**. Each item keeps the place where it first appeared.
 
-Real interaction also matters. Research links more intensive interaction to better comprehension of implied meaning, and a study-abroad study linked time spent speaking and reading outside class to gains in speed. Subtext lets you check a changed time or find your own words to ask again within that conversation. [Interaction and implied meaning](https://www.jbe-platform.com/content/journals/10.1075/ap.19008.sag) · [Language contact study](https://experts.nau.edu/en/publications/cognition-language-contact-and-the-development-of-pragmatic-compr/)
+| Mode | What you get |
+| --- | --- |
+| **Follow a video or a call** (desktop Chrome) | Choose the sound of a browser tab. Subtext keeps small words that turn a sentence around ("can't", "unless", "only"), places, every time, day and amount, and what you are told to do. **What word?** lists the last six seconds of words. |
+| **Follow a conversation** | Plain-English meaning, replies you can say or show, and a read-back of any time, day or amount using only the words that were said. A correction is read back as the new value beside the old one. |
+| **Read a message** | Paste an email or chat. Subtext lists what it asks of you and explains phrases such as "circle back" in place. |
+| **Try a recorded one** | A practice conversation with three fictional speakers. A judge can use it with no microphone. |
 
-US higher education enrolled more than 1.17 million international students in 2024/25. Separately, American Community Survey estimates for 2019–2023 put the US population with limited English proficiency above 25 million. These figures describe the setting, and the groups overlap. [Open Doors data](https://global.lehigh.edu/news/lehigh-university-international-student-enrollment-2024-2025) · [ACS population estimates](https://boostlingo.com/resources/lep-state-map/)
+Nothing is counted or scored. In the video and conversation modes nothing is stored: the list lives on the screen.
 
-## Evidence and limits
+![Conversation replies](docs/images/03-conversation-replies.png)
 
-The tables below report precision and recall on text. We also compare the listener model to its Python reference, simulate listeners, and test complete browser flows. The scripted voices and conversations are fictional so others can repeat the same choices without recording anyone. We have no field trial, participant outcomes or deployment evidence. Recognition accuracy on real audio is still unmeasured.
+## How Firebase AI Logic is used
 
-The owner pilot will compare the same listener’s answers by question type with and without help, record when a repair phrase worked, and track how much help the same lines receive over two weeks. One person’s results describe that pilot only. [Research and validation plan](docs/RESEARCH.md)
+Firebase AI Logic runs Gemini Nano in the browser. The model only rephrases. Rules decide what is kept, and rules check every time, day and amount the model returns. The code is in [`src/ai/firebase-sdk.ts`](src/ai/firebase-sdk.ts).
 
-## For judges
+1. **Device first.** With Gemini Nano available, the model restates a line in plain words and refines replies. The app keeps the answer only if every time, day and amount matches what was said. A badge shows where each result ran: AI off, On-device AI, or cloud.
+2. **Cloud, with limits.** Only fictional practice lines, only after the user agrees, behind App Check (reCAPTCHA Enterprise) and a Remote Config switch (`cloud_enabled`, `cloud_model`).
+3. **No silent cloud.** The SDK can send an `ONLY_ON_DEVICE` request to the cloud when the browser has no on-device model. The app checks `LanguageModel.availability()` first and discards any `in_cloud` result on the private path.
 
-Live: https://subtext.subtext-hack.workers.dev
+![How it works](docs/images/06-how-it-works.png)
 
-1. Open Subtext. On a device with local recognition, choose **Start a conversation**, inform the participants and confirm the notice. Ask someone to change a time in a sentence and watch the old value move under the new one.
-2. On any browser, choose **Read a message** and then **Try an example**. The fictional message shows a request with its day, an amount, a condition and a written correction that moves the day; paste your own email or chat to read it the same way.
-3. To try the conversation screen on your own, choose **Try a recorded one**, select **Everyday: Weekend plans** and begin. Follow the three fictional speakers through dinner plans. You can tap a reply when a friend asks you a question. With no local voice, the lines appear on a timer.
-4. Choose **What was that?** to reopen a difficult line and its meaning. **Still lost** gives you words you can say to the speaker. If you used them and understood the answer, tap **I asked, and got it**.
-5. Read the memo of what people agreed, then **Keep** or **Delete** it. The recorded conversation also offers **Check yourself** for anyone who wants to revisit the details.
+## Try it in three minutes
 
-The fictional conversations are in English. The interface and the offline explanations are available in English and Japanese. **Work: Team meeting** is the second scenario.
+1. Open the live site in desktop Chrome and choose **Follow a conversation**. With no microphone, type a line you heard, such as `the midterm has been moved to room 204, not the main hall`.
+2. Choose **Read a message**, then **Try an example**.
+3. Choose **Try a recorded one** for a practice conversation with three fictional speakers.
 
-For Gemini Nano, use desktop Chrome 148 or later, at least 22 GB free on the Chrome profile drive, and either more than 4 GB VRAM or at least 16 GB RAM with four CPU cores. The browser also needs a supported operating system and a connection for the first model download. Speech recognition has a separate on-device language pack. [Chrome built-in AI requirements](https://developer.chrome.com/docs/ai/prompt-api#review-the-hardware-requirements)
+For Gemini Nano use desktop Chrome 148 or later with the Chrome [built-in AI requirements](https://developer.chrome.com/docs/ai/prompt-api#review-the-hardware-requirements). Without it, the rules still work and the badge says **AI off**.
 
 ### Run locally
 
-Use Node.js 22.12 or newer (Node.js 24 LTS also works).
+Node.js 22.12 or newer.
 
 ```sh
 npm ci
@@ -45,77 +50,17 @@ npm run build
 npm test
 npx playwright install chromium
 npm run e2e
-npm run check:english
 ```
 
-Open the localhost URL printed by Vite. Firebase setup is optional for the rules-only demo and required to test AI Logic. [Owner setup and deployment](docs/SETUP.md)
+Firebase setup is optional for the rules-only app and needed to test AI Logic. See [setup](docs/SETUP.md).
 
-## Screenshots
+## Why it matters
 
-The production-build screenshots use the real meeting flow with fictional recognition results supplied by Playwright. The browser has local speech stubs and no Firebase credentials. Regenerate all 20 images with `V8_CAPTURE=1 npm run e2e -- v8-screens`.
+Listeners can know every word and still lose the one that matters. In a study of conversations across 12 languages, listeners asked a speaker to repeat or clarify about once every 1.4 minutes [(Dingemanse et al., 2015)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4573759/). Subtext helps with the part that is easy to lose and hard to ask about. Captions give everyone every word; in [one lab study](https://pubs.asha.org/doi/full/10.1044/2025_AJA-25-00018), listeners combining time-locked sound with delayed, imperfect text reported more fatigue than those without captions. That is why the video mode shows a short list instead of every word.
 
-| Screen | English · desktop | English · phone | Japanese · desktop | Japanese · phone |
-| --- | --- | --- | --- | --- |
-| Start | [1280 × 800](docs/screenshots/v8/start-en-1280x800.png) | [390 × 844](docs/screenshots/v8/start-en-390x844.png) | [1280 × 800](docs/screenshots/v8/start-ja-1280x800.png) | [390 × 844](docs/screenshots/v8/start-ja-390x844.png) |
-| Conversation with three cards | [1280 × 800](docs/screenshots/v8/during-en-1280x800.png) | [390 × 844](docs/screenshots/v8/during-en-390x844.png) | [1280 × 800](docs/screenshots/v8/during-ja-1280x800.png) | [390 × 844](docs/screenshots/v8/during-ja-390x844.png) |
-| Explanation open | [1280 × 800](docs/screenshots/v8/explanation-en-1280x800.png) | [390 × 844](docs/screenshots/v8/explanation-en-390x844.png) | [1280 × 800](docs/screenshots/v8/explanation-ja-1280x800.png) | [390 × 844](docs/screenshots/v8/explanation-ja-390x844.png) |
-| Repair you can say | [1280 × 800](docs/screenshots/v8/repair-en-1280x800.png) | [390 × 844](docs/screenshots/v8/repair-en-390x844.png) | [1280 × 800](docs/screenshots/v8/repair-ja-1280x800.png) | [390 × 844](docs/screenshots/v8/repair-ja-390x844.png) |
-| Conversation memo | [1280 × 800](docs/screenshots/v8/memo-en-1280x800.png) | [390 × 844](docs/screenshots/v8/memo-en-390x844.png) | [1280 × 800](docs/screenshots/v8/memo-ja-1280x800.png) | [390 × 844](docs/screenshots/v8/memo-ja-390x844.png) |
+## How it is built
 
-### Earlier v7 review
-
-These captures preserve the v7 first run, practice rounds, checkpoint feedback, end screen and ledger. They were collected before recorded conversations replaced the round-by-round flow.
-
-| Screen | English · desktop | English · phone | Japanese · desktop | Japanese · phone |
-| --- | --- | --- | --- | --- |
-| Start | [1280 × 800](docs/screenshots/v7/start-en-1280x800.png) | [390 × 844](docs/screenshots/v7/start-en-390x844.png) | [1280 × 800](docs/screenshots/v7/start-ja-1280x800.png) | [390 × 844](docs/screenshots/v7/start-ja-390x844.png) |
-| Practice intro | [1280 × 800](docs/screenshots/v7/intro-en-1280x800.png) | [390 × 844](docs/screenshots/v7/intro-en-390x844.png) | [1280 × 800](docs/screenshots/v7/intro-ja-1280x800.png) | [390 × 844](docs/screenshots/v7/intro-ja-390x844.png) |
-| Round | [1280 × 800](docs/screenshots/v7/round-en-1280x800.png) | [390 × 844](docs/screenshots/v7/round-en-390x844.png) | [1280 × 800](docs/screenshots/v7/round-ja-1280x800.png) | [390 × 844](docs/screenshots/v7/round-ja-390x844.png) |
-| Checkpoint feedback | [1280 × 800](docs/screenshots/v7/checkpoint-en-1280x800.png) | [390 × 844](docs/screenshots/v7/checkpoint-en-390x844.png) | [1280 × 800](docs/screenshots/v7/checkpoint-ja-1280x800.png) | [390 × 844](docs/screenshots/v7/checkpoint-ja-390x844.png) |
-| Practice end | [1280 × 800](docs/screenshots/v7/end-en-1280x800.png) | [390 × 844](docs/screenshots/v7/end-en-390x844.png) | [1280 × 800](docs/screenshots/v7/end-ja-1280x800.png) | [390 × 844](docs/screenshots/v7/end-ja-390x844.png) |
-| In Japanese open | [1280 × 800](docs/screenshots/v7/in-japanese-en-1280x800.png) | [390 × 844](docs/screenshots/v7/in-japanese-en-390x844.png) | [1280 × 800](docs/screenshots/v7/in-japanese-ja-1280x800.png) | [390 × 844](docs/screenshots/v7/in-japanese-ja-390x844.png) |
-
-### Final-review captures
-
-The following images preserve the seven-step final review before the v7 redesign. To reproduce those images, run `E2E_CAPTURE=1 npm run e2e` at revision `32844e5` with Playwright Chromium installed.
-
-| Screen | Desktop | Phone |
-| --- | --- | --- |
-| Scenario picker | [1280 × 800](docs/screenshots/final/scenario-picker-desktop.png) | [390 × 844](docs/screenshots/final/scenario-picker-phone.png) |
-| Everyday round 3, indirect replies | [1280 × 800](docs/screenshots/final/everyday-round-with-help-desktop.png) | [390 × 844](docs/screenshots/final/everyday-round-with-help-phone.png) |
-| Everyday end | [1280 × 800](docs/screenshots/final/everyday-end-desktop.png) | [390 × 844](docs/screenshots/final/everyday-end-phone.png) |
-| Work practice with help | [1280 × 800](docs/screenshots/final/work-round-with-help-desktop.png) | [390 × 844](docs/screenshots/final/work-round-with-help-phone.png) |
-| Work end | [1280 × 800](docs/screenshots/final/work-end-desktop.png) | [390 × 844](docs/screenshots/final/work-end-phone.png) |
-| Which part? | [1280 × 800](docs/screenshots/final/which-part-desktop.png) | [390 × 844](docs/screenshots/final/which-part-phone.png) |
-| Repair phrase | [1280 × 800](docs/screenshots/final/repair-desktop.png) | [390 × 844](docs/screenshots/final/repair-phone.png) |
-| Conversations that went well | [1280 × 800](docs/screenshots/final/conversations-that-went-well-desktop.png) | [390 × 844](docs/screenshots/final/conversations-that-went-well-phone.png) |
-| Comfort zone | [1280 × 800](docs/screenshots/final/comfort-zone-desktop.png) | [390 × 844](docs/screenshots/final/comfort-zone-phone.png) |
-| How you listen | [1280 × 800](docs/screenshots/final/how-you-listen-desktop.png) | [390 × 844](docs/screenshots/final/how-you-listen-phone.png) |
-
-## How it works
-
-A line can be hard on its own (**load**). Difficult lines can leave a backlog that makes the easy line after them hard (**overflow**). You can know you missed something and still find it hard to ask (**repair**).
-
-1. Rules break a line into parts in five dimensions: Words, Figures, Logic, Changes and Pace.
-2. The model starts with one overall tendency and five relative tendencies. Recent load decays over time.
-3. Practice answers, requests to repeat, taps on the part you lost and repair responses update those estimates. A quiet window is evidence with its own likelihood.
-4. The app uses uncertainty and the stakes of the line to decide how much help to show.
-5. The model updates locally as you use it. You can inspect, correct, export or delete what it learned.
-
-| Help | What appears |
-| --- | --- |
-| H0 | The ledger row |
-| H1 | A reason the user can request in the rewind. Attention changes while the model's predicted understanding stays the same as H0. |
-| H2 | Short glosses for unfamiliar words or indirect phrases |
-| H3 | A plain restatement, verified against the original if AI is used |
-
-The automatic policy chooses the smallest level that reaches the target. H0 wins its tie with H1. A text repair phrase appears when you choose **Still lost**, or for a high-stakes line with less than a 0.6 chance of understanding even at H3. Confirming that it worked can add a remembered moment.
-
-Success value gives more weight to moments that were difficult for you and that you carried more of yourself. It orders the moments without exposing a score. **What went well** compares the help the same practice lines would get today with a snapshot at least seven days old, and shows an uncertain outline of what you can follow unaided at a calm pace. [Listener model](docs/MODEL.md)
-
-## The listening twin
-
-The local profile stores model numbers, word states, dictionary IDs, session dates and memories described by slot type. Memories may include the title or note you enter. The profile contains no meeting audio, transcript, identity of other real participants, or voice and health information. **How you listen** explains observations with their evidence. Alex and Mika are fictional listeners for comparing the same line without changing your profile. [Listening twin design](docs/TWIN.md)
+Static Vite and TypeScript PWA, no server of our own, Cloudflare Workers static assets, Firebase on the free plan. Rules extract what is kept ([`src/rules`](src/rules), English and Japanese). A listener model decides how much help to show ([model](docs/MODEL.md), [system model](docs/SYSTEM_MODEL.md)). The TypeScript model matched its Python reference to within 1e-6 on a fixed sequence ([test](tests/listener.test.ts)).
 
 ## Where the text goes
 
@@ -137,7 +82,13 @@ Before any AI call that includes other people's text, the app checks `LanguageMo
 
 ## Evaluation
 
-The rule authors wrote and labelled the authored fixtures to test regressions in English and Japanese. The original 100 sentences share cue words with the rule definitions. The expanded set adds other phrasings and authored recognition-style text. The evaluator scores rule signals by kind. The ledger groups related signals into one row per utterance. The independent and Probe A corpora are frozen, and the current table reruns those same fixtures after rule changes. Actual on-device speech recognition remains unmeasured. [First independent scores](data/eval/independent/README.md) · [First Probe A scores](data/eval/probe-a/README.md) · [Evaluation corpora and protocol](data/eval/README.md)
+What is measured and what is not:
+
+- Rule precision and recall on typed text, in the tables below. The authors wrote and labelled the sentences; the independent and Probe A sets are frozen.
+- Rules take about 1 ms per line. That is processing time, not the delay on a real device, which we have not measured.
+- Not measured: whether the keep list helps people, recognition accuracy on real speech, and listening to a tab's sound on a physical device (covered by automated tests with stubbed speech).
+
+[Corpora and protocol](data/eval/README.md) · [Evaluation plan](docs/EVALUATION_PLAN.md) · [Status](docs/STATUS.md)
 
 <!-- evaluation:start -->
 
@@ -187,7 +138,7 @@ P / R are precision and recall. A dash means there is no measurement or the deno
 
 <!-- evaluation:end -->
 
-Run `npm run evaluate` to inspect the results, `npm run evaluate:update` to refresh the tables, and `npm run evaluate:check` to check the authored precision baseline and table freshness.
+Run `npm run evaluate` to inspect the results, `npm run evaluate:update` to refresh the tables, and `npm run evaluate:check` to check the baseline and table freshness.
 
 ### Listener-model simulation
 
@@ -201,22 +152,6 @@ On 2026-11-22 the reference simulation was rerun with the recalibrated prior. It
 
 Three minutes cannot know a person. These are simulated results. Practice shows what happened and labels tentative evidence. Firm statements need stronger evidence from longer use. [Simulation method and thresholds](docs/MODEL.md#9-what-the-numbers-say-and-what-that-means-for-the-product)
 
-### Listening twin evaluation
-
-The TypeScript posterior matched the Python reference on the fixed golden sequence to within `1e-6`. The sequence verifies the model update on simulated observations. [Golden test](tests/listener.test.ts) · [Python reference](tools/model-sim/golden_sequence.py)
-
-The automated English demo replay passed. Each profile heard 15 lines and made three scripted asks. Alex gets the vendor gloss and flags the first condition. Mika flags the budget and deadline correction. The test also checks the early statements after the asks (three events for Alex’s conditions, and three for Mika’s numbers and two for Mika’s corrections). [Replay test](tests/twin-estimates.test.ts)
-
-Owner pilot (to be filled by the owner). Record the fading-help comparison and the number of firm statements after each session. This pilot is one listener’s observation.
-
-| Session | Practice lines offered help, now / reference | Firm statements |
-| --- | --- | --- |
-| 1 | Pending | Pending |
-| 2 | Pending | Pending |
-| 3 | Pending | Pending |
-
-[Owner pilot procedure](docs/SETUP.md#run-the-listening-twin-pilot)
-
 ## Notices
 
 **For the person using Subtext.** Tell everyone before starting a live conversation and share the participant notice. Follow the rules of the workplace, school, exam or interview venue. Use live help there only when it is permitted. Audio stays in the recognizer on this device and the app never saves or sends it. Records and word-book entries use this browser's local storage database. Saving the original transcript is off by default. You can remove one record in Records or clear all local app data in Settings.
@@ -229,15 +164,11 @@ Owner pilot (to be filled by the owner). Record the fading-help comparison and t
 
 ## Limitations
 
-Noise and overlapping speakers can reduce recognition accuracy. The mic recognizer cannot tell participants apart, and the pins can miss or misread details. Check the original before acting on a pin or a rewrite. Live recognition depends on the browser's local language pack. **Not a medical tool.** [Responsible use](docs/RESPONSIBLE_USE.md)
+Noise and overlapping speakers can reduce recognition accuracy. The recognizer cannot tell participants apart, and the keep list can miss or misread details. Check the original before acting on it. **Not a medical tool.** [Responsible use](docs/RESPONSIBLE_USE.md)
 
 ## Licences and credits
 
-- Subtext code is licensed under [Apache-2.0](LICENSE).
-- Prior work: the listener model's estimation idea comes from the author's earlier hackathon reader, FlexRead (2nd EGH Hackathon). Subtext changes its main assumption and reuses none of its code.
-- The practice room uses a bundled copy of Three.js. [MIT License](public/licenses/three.txt)
-- Original dictionary and evaluation data are licensed under [CC BY 4.0](data/SOURCES.md).
-- The self-hosted typefaces Atkinson Hyperlegible and BIZ UDPGothic are distributed under the SIL Open Font License. Their licence notices are in [public/fonts](public/fonts).
-- Firebase's JavaScript SDK and the build and test tools are third-party dependencies with their own licences. The device checks and design references were present in this repository before the app implementation. AI coding assistants were used during development.
-
-[Build specification](docs/SPEC.md) · [Implementation status](docs/STATUS.md) · [Device checks](tools/day1-checks) · [Design references](docs/design) · [Devpost draft](docs/DEVPOST.md) · [Video script](docs/VIDEO.md)
+- Code: [Apache-2.0](LICENSE).
+- Prior work: the listener model's estimation idea comes from the author's earlier hackathon reader, FlexRead. Subtext changes its main assumption and reuses none of its code.
+- Three.js for the practice room: [MIT](public/licenses/three.txt). Dictionary and evaluation data: [CC BY 4.0](data/SOURCES.md). Fonts Atkinson Hyperlegible and BIZ UDPGothic: SIL Open Font License, notices in [public/fonts](public/fonts).
+- Firebase's JavaScript SDK and the build and test tools have their own licences. AI coding assistants were used during development.
