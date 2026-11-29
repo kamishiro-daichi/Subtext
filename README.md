@@ -97,9 +97,11 @@ Firebase AI Logic runs Gemini Nano in the browser. The model only rephrases. Rul
 
 ## Try it in three minutes
 
-1. Open the live site in desktop Chrome and choose **Follow a conversation**. With no microphone, type a line you heard, such as `the midterm has been moved to room 204, not the main hall`.
-2. Choose **Read a message**, then **Try an example**.
-3. Choose **Try a recorded one** for a practice conversation with three fictional speakers.
+1. Choose **Try a recorded one** for a practice conversation with three fictional speakers. It needs no microphone and no speech pack.
+2. Choose **Follow a conversation** and open **Type what they said**. Type a line you heard, such as `the midterm has been moved to room 204, not the main hall`.
+3. Choose **Read a message**, then **Try an example**.
+
+Live voice input is English only and needs the on-device English speech pack in desktop Chrome. It has not been tested on a real microphone, so the typed line and the recorded conversation are the paths verified for review. A [35-second screen recording](docs/media/subtext-screen-demo.mp4) of the live site shows the start screen, the listening screen, ready-made phrases and the memo.
 
 For Gemini Nano use desktop Chrome 148 or later with the Chrome [built-in AI requirements](https://developer.chrome.com/docs/ai/prompt-api#review-the-hardware-requirements). Without it, the rules still work and the badge says **AI off**.
 
