@@ -21,15 +21,52 @@ Nothing is counted or scored. In the video and conversation modes nothing is sto
 
 ![Conversation replies](docs/images/03-conversation-replies.png)
 
-## How Firebase AI Logic is used
-
-Firebase AI Logic runs Gemini Nano in the browser. The model only rephrases. Rules decide what is kept, and rules check every time, day and amount the model returns. The code is in [`src/ai/firebase-sdk.ts`](src/ai/firebase-sdk.ts).
-
-1. **Device first.** With Gemini Nano available, the model restates a line in plain words and refines replies. The app keeps the answer only if every time, day and amount matches what was said. A badge shows where each result ran: AI off, On-device AI, or cloud.
-2. **Cloud, with limits.** Only fictional practice lines, only after the user agrees, behind App Check (reCAPTCHA Enterprise) and a Remote Config switch (`cloud_enabled`, `cloud_model`).
-3. **No silent cloud.** The SDK can send an `ONLY_ON_DEVICE` request to the cloud when the browser has no on-device model. The app checks `LanguageModel.availability()` first and discards any `in_cloud` result on the private path.
+## Technology
 
 ![How it works](docs/images/06-how-it-works.png)
+
+**Pipeline.** Everything in steps 1 to 4 runs in the browser.
+
+| Step | What happens | Where in the code |
+| --- | --- | --- |
+| 1. Sound in | The sound of a browser tab (`getDisplayMedia`), the microphone, or typed text | [`src/interpret/tab.ts`](src/interpret/tab.ts) |
+| 2. Recognition | Chrome's on-device `SpeechRecognition` with `processLocally = true`. Partial words arrive every few hundred milliseconds. | [`src/speech/index.ts`](src/speech/index.ts) |
+| 3. Rules | English and Japanese rules find negations, conditions, changes, limits, times, days, amounts, places and tasks. | [`src/interpret/keep.ts`](src/interpret/keep.ts), [`figures.ts`](src/interpret/figures.ts), [`src/rules`](src/rules) |
+| 4. Screen | Kept items go to 3 to 5 fixed places. Replies come from a situations table. Recent words are held in memory for 30 seconds. | [`slots.ts`](src/interpret/slots.ts), [`replies.ts`](src/interpret/replies.ts), [`recent.ts`](src/interpret/recent.ts) |
+| 5. Model (optional) | With Gemini Nano, Firebase AI Logic rephrases a line. Rules check every time, day and amount before the answer is shown. | [`src/ai/firebase-sdk.ts`](src/ai/firebase-sdk.ts), [`guard.ts`](src/ai/guard.ts) |
+
+**Stack.**
+
+| Part | Technology | Role |
+| --- | --- | --- |
+| App | TypeScript, Vite, PWA with a Service Worker | Static files only; works offline after the first load |
+| AI | Firebase AI Logic (`firebase/ai`), Gemini Nano via `InferenceMode` | Rephrases lines on the device |
+| Abuse protection | Firebase App Check, reCAPTCHA Enterprise | Required for any cloud call |
+| Switches | Firebase Remote Config | `cloud_enabled`, `cloud_model`; turns the cloud path off for everyone |
+| Speech | Web Speech API (on-device only) | Turns sound into text without leaving the device |
+| Storage | IndexedDB | Settings only. Nothing from a conversation is stored. |
+| Hosting | Cloudflare Workers static assets | No server of our own, no billing account |
+| Practice room | Three.js (bundled) | Three fictional speakers |
+| Tests | Vitest, Playwright | Rules, flows at desktop and phone widths, offline use |
+
+**Privacy by construction.**
+
+| Input | Where it can go |
+| --- | --- |
+| Other people's speech and words | On-device recognition and, if present, Gemini Nano. The app checks `LanguageModel.availability()` first and discards any `in_cloud` result on this path. |
+| Your own pasted text | On-device rewrite. A cloud rewrite needs a redacted preview and your agreement for that request. |
+| Fictional practice lines | May use the Gemini free tier after you agree, behind App Check and the Remote Config switch. |
+| Audio | Never stored or sent in the deployed build. |
+
+Flowcharts of the pipeline, its states and the trust boundary are in [docs/SYSTEM_MODEL.md](docs/SYSTEM_MODEL.md).
+
+## How Firebase AI Logic is used
+
+Firebase AI Logic runs Gemini Nano in the browser. The model only rephrases. Rules decide what is kept, and rules check every time, day and amount the model returns.
+
+1. **Device first.** The app keeps the model's answer only if every time, day and amount matches what was said. A badge shows where each result ran: AI off, On-device AI, or cloud.
+2. **Cloud, with limits.** Fictional practice lines only, only after the user agrees, behind App Check and the Remote Config switch.
+3. **No silent cloud.** The SDK can send an `ONLY_ON_DEVICE` request to the cloud when the browser has no on-device model. The app checks availability first.
 
 ## Try it in three minutes
 
@@ -54,103 +91,19 @@ npm run e2e
 
 Firebase setup is optional for the rules-only app and needed to test AI Logic. See [setup](docs/SETUP.md).
 
-## Why it matters
+## Terms
 
-Listeners can know every word and still lose the one that matters. In a study of conversations across 12 languages, listeners asked a speaker to repeat or clarify about once every 1.4 minutes [(Dingemanse et al., 2015)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4573759/). Subtext helps with the part that is easy to lose and hard to ask about. Captions give everyone every word; in [one lab study](https://pubs.asha.org/doi/full/10.1044/2025_AJA-25-00018), listeners combining time-locked sound with delayed, imperfect text reported more fatigue than those without captions. That is why the video mode shows a short list instead of every word.
+| Term | Meaning here |
+| --- | --- |
+| Keep list | The few items Subtext holds on screen: a "not", a change, a limit, a time, a place, a task |
+| Fixed place | One of 3 to 5 slots. An item stays where it first appeared. |
+| What word? | Lists the words from the last six seconds, newest first, from memory only |
+| Read-back | A reply that repeats a time, day or amount using only the words that were said |
+| Badge | The label on screen that says where a result ran |
 
-## How it is built
+## What is and is not verified
 
-Static Vite and TypeScript PWA, no server of our own, Cloudflare Workers static assets, Firebase on the free plan. Rules extract what is kept ([`src/rules`](src/rules), English and Japanese). A listener model decides how much help to show ([model](docs/MODEL.md), [system model](docs/SYSTEM_MODEL.md)). The TypeScript model matched its Python reference to within 1e-6 on a fixed sequence ([test](tests/listener.test.ts)).
-
-## Where the text goes
-
-| Input | Preferred route | If Nano is unavailable |
-| --- | --- | --- |
-| Other people's speech, pins, and **What was that?** | Guarded on-device inference only | Rules and offline dictionary |
-| Bundled fictional demo | Prefer on-device | Free Gemini cloud tier if the cloud gate permits it, otherwise rules |
-| One standalone term missing from the offline dictionary | Prefer on-device | Free Gemini cloud tier if the cloud gate permits it, otherwise no generated definition |
-| Your own pasted text | Guarded on-device rewrite with up to two intent checks | Review the locally redacted text and explicitly consent to send it once. The cloud gate must also permit the request. |
-| Real user's twin summary with a real meeting or a demo viewed as **You** | Guarded `ONLY_ON_DEVICE` recap | Rules ordering |
-| Fictional persona's twin summary with bundled demo lines | Demo path, prefer on-device | Gemini cloud only when the cloud gate permits it, otherwise rules ordering |
-| In my language | An authored gloss when available, then guarded Gemini Nano | The on-device desktop Chrome Translator if the pair is ready, otherwise an unavailable message |
-| Practice recap | Guarded `ONLY_ON_DEVICE` recap with the listener summary | Gemini cloud may receive only consented bundled fictional lines and a fixed instruction when the cloud gate permits it. The result shows the exact sent text. Otherwise, rules ordering. |
-| Spoken practice answers | On-device recognition and local answer matching | Use the tap options. Spoken answers are never saved or sent. |
-
-Cloud inference requires all four conditions: an affirmative age check (18+), confirmation that you are outside the EEA, UK and Switzerland, an internet connection, and the Remote Config switch `cloud_enabled`. A time zone starting with `Europe/` defaults to cloud off. Remote Config also selects `cloud_model`. A quota failure leaves the available on-device and rules paths usable.
-
-Before any AI call that includes other people's text, the app checks `LanguageModel.availability() === 'available'`. It accepts only on-device responses to that request. The app accepts an AI-adjusted line only after deterministic verification and keeps the original visible or one tap away.
-
-## Evaluation
-
-What is measured and what is not:
-
-- Rule precision and recall on typed text, in the tables below. The authors wrote and labelled the sentences; the independent and Probe A sets are frozen.
-- Rules take about 1 ms per line. That is processing time, not the delay on a real device, which we have not measured.
-- Not measured: whether the keep list helps people, recognition accuracy on real speech, and listening to a tab's sound on a physical device (covered by automated tests with stubbed speech).
-
-[Corpora and protocol](data/eval/README.md) · [Evaluation plan](docs/EVALUATION_PLAN.md) · [Status](docs/STATUS.md)
-
-<!-- evaluation:start -->
-
-P / R are precision and recall. A dash means there is no measurement or the denominator was zero.
-
-**Authored typed text · 384 labelled sentences**
-
-| Pin kind | English P / R | Japanese P / R | Combined P / R |
-|---|---:|---:|---:|
-| `request` | 100.0% / 100.0% | 100.0% / 100.0% | 100.0% / 100.0% |
-| `deadline` | 100.0% / 100.0% | 100.0% / 100.0% | 100.0% / 100.0% |
-| `number` | 100.0% / 100.0% | 100.0% / 100.0% | 100.0% / 100.0% |
-| `name` | 100.0% / 100.0% | 100.0% / 100.0% | 100.0% / 100.0% |
-| `condition` | 100.0% / 100.0% | 100.0% / 100.0% | 100.0% / 100.0% |
-| `correction` | 100.0% / 100.0% | 100.0% / 100.0% | 100.0% / 100.0% |
-| `question_to_me` | 100.0% / 100.0% | 100.0% / 100.0% | 100.0% / 100.0% |
-
-**Independent typed text · 100 labelled sentences**
-
-| Pin kind | English P / R | Japanese P / R | Combined P / R |
-|---|---:|---:|---:|
-| `request` | 83.3% / 100.0% | 92.3% / 100.0% | 88.0% / 100.0% |
-| `deadline` | 90.9% / 100.0% | 100.0% / 100.0% | 95.0% / 100.0% |
-| `number` | 100.0% / 100.0% | 100.0% / 100.0% | 100.0% / 100.0% |
-| `name` | 100.0% / 100.0% | 100.0% / 92.9% | 100.0% / 96.3% |
-| `condition` | 100.0% / 90.0% | 100.0% / 90.0% | 100.0% / 90.0% |
-| `correction` | 100.0% / 100.0% | 100.0% / 100.0% | 100.0% / 100.0% |
-| `question_to_me` | 100.0% / 100.0% | 100.0% / 100.0% | 100.0% / 100.0% |
-
-**Probe A typed text · 68 labelled sentences**
-
-| Pin kind | English P / R | Japanese P / R | Combined P / R |
-|---|---:|---:|---:|
-| `request` | 100.0% / 100.0% | 100.0% / 100.0% | 100.0% / 100.0% |
-| `deadline` | 100.0% / 100.0% | 100.0% / 100.0% | 100.0% / 100.0% |
-| `number` | 100.0% / 100.0% | 100.0% / 100.0% | 100.0% / 100.0% |
-| `name` | 100.0% / 90.0% | 100.0% / 90.0% | 100.0% / 90.0% |
-| `condition` | 100.0% / 100.0% | 100.0% / 100.0% | 100.0% / 100.0% |
-| `correction` | 100.0% / 100.0% | 100.0% / 100.0% | 100.0% / 100.0% |
-| `question_to_me` | 100.0% / 100.0% | 100.0% / 100.0% | 100.0% / 100.0% |
-
-**Authored on-device speech recognition** is unmeasured.
-
-**Independent on-device speech recognition** is unmeasured.
-
-**Probe A on-device speech recognition** is unmeasured.
-
-<!-- evaluation:end -->
-
-Run `npm run evaluate` to inspect the results, `npm run evaluate:update` to refresh the tables, and `npm run evaluate:check` to check the baseline and table freshness.
-
-### Listener-model simulation
-
-On 2026-11-22 the reference simulation was rerun with the recalibrated prior. It used 400 simulated listeners per case. One case missed corrections four times as often and figures about twice as often as its own average. The comparison case was an average simulated listener. Each simulated meeting had 30 lines.
-
-| After | Early guesses for corrections / figures | False early guesses | Firm statements for corrections / figures | False firm statements |
-| --- | --- | --- | --- | --- |
-| One practice | 15% / 24% | Up to 13% | 1% / 2% | 0% |
-| Practice and three meetings | 67% / 41% | Up to 20% | 22% / 7% | Up to 2% |
-| Practice and ten meetings | 97% / 62% | Up to 22% | 63% / 10% | Up to 1% |
-
-Three minutes cannot know a person. These are simulated results. Practice shows what happened and labels tentative evidence. Firm statements need stronger evidence from longer use. [Simulation method and thresholds](docs/MODEL.md#9-what-the-numbers-say-and-what-that-means-for-the-product)
+Automated tests cover the rules, offline use and complete flows. We have not run a study with listeners, measured recognition on real speech, or timed the delay on a physical device. The rule scores and simulations are the authors' own checks, listed in [docs/EVALUATION.md](docs/EVALUATION.md). They are not evidence that Subtext helps people.
 
 ## Notices
 

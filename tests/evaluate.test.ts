@@ -22,6 +22,7 @@ beforeEach(async () => {
     mkdir(join(workspace, 'data/eval/independent'), { recursive: true }),
     mkdir(join(workspace, 'tools')),
     mkdir(join(workspace, 'src')),
+    mkdir(join(workspace, 'docs')),
   ]);
   await Promise.all([
     cp(join(source, 'tools/evaluate.mjs'), join(workspace, 'tools/evaluate.mjs')),
@@ -31,7 +32,7 @@ beforeEach(async () => {
     cp(join(source, 'data/eval/precision-baseline.json'), join(workspace, 'data/eval/precision-baseline.json')),
     cp(join(source, 'src/rules'), join(workspace, 'src/rules'), { recursive: true }),
     symlink(join(source, 'node_modules'), join(workspace, 'node_modules'), 'junction'),
-    writeFile(join(workspace, 'README.md'), '<!-- evaluation:start -->\n<!-- evaluation:end -->\n'),
+    writeFile(join(workspace, 'docs/EVALUATION.md'), '<!-- evaluation:start -->\n<!-- evaluation:end -->\n'),
   ]);
 });
 

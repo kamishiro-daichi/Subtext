@@ -6,7 +6,7 @@ import { createServer } from 'vite';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const corpus = resolve(root, 'data/eval');
-const readmePath = resolve(root, 'README.md');
+const readmePath = resolve(root, 'docs/EVALUATION.md');
 const baselinePath = resolve(corpus, 'precision-baseline.json');
 const languages = ['en', 'ja'];
 const sections = [...languages, 'all'];
@@ -248,7 +248,7 @@ function readmeWithTable(readme, markdown) {
   const finishIndex = readme.indexOf(end);
   if (startIndex < 0 || finishIndex < startIndex || readme.lastIndexOf(begin) !== startIndex ||
       readme.lastIndexOf(end) !== finishIndex) {
-    throw new Error('README requires exactly one ordered pair of evaluation markers.');
+    throw new Error('docs/EVALUATION.md requires exactly one ordered pair of evaluation markers.');
   }
   return `${readme.slice(0, startIndex + begin.length)}\n\n${markdown}\n\n${readme.slice(finishIndex)}`;
 }
@@ -325,7 +325,7 @@ async function main() {
     const updated = readmeWithTable(readme, markdown);
     if (options['write-readme']) await writeFile(readmePath, updated);
     if (options['check-readme'] && updated !== readme) {
-      throw new Error('README evaluation table is stale. Run npm run evaluate:update.');
+      throw new Error('docs/EVALUATION.md evaluation table is stale. Run npm run evaluate:update.');
     }
   }
   process.stdout.write(`${markdown}\n`);
