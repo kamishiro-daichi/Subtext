@@ -1,0 +1,5 @@
+.pasted-original {
+  margin-block-start: var(--space-2);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}

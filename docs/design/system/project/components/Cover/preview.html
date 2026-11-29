@@ -1,0 +1,48 @@
+<!-- @dsCard height=288 -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Subtext</title>
+<style>
+  html, body { margin: 0; height: 100%; }
+  body { background: var(--surface); color: var(--ink); font-family: var(--font-sans); overflow: hidden; }
+  .cover { position: relative; height: 288px; overflow: hidden; }
+  .art { position: absolute; top: 0; left: 480px; width: 480px; height: 288px; overflow: hidden; }
+  .art svg { display: block; width: 480px; height: 288px; }
+  .deep { fill: var(--deep); }
+  .marker { fill: var(--marker); }
+  .ink { fill: var(--ink); }
+  .swell { fill: none; stroke: var(--deep-2); stroke-width: 2; }
+  .sq { rx: var(--radius-none); }
+  .words { position: absolute; left: var(--space-8); bottom: var(--space-8); max-width: 440px; }
+  .name { margin: 0; font-size: 104px; line-height: 0.92; font-weight: 700; letter-spacing: -0.01em; color: var(--ink); }
+  .tag { margin: var(--space-3) 0 0 4px; font-size: 14px; line-height: 20px; color: var(--quiet); }
+</style>
+</head>
+<body>
+<div class="cover">
+<div class="art" aria-hidden="true">
+<svg viewBox="0 0 480 288" width="480" height="288">
+<!--
+  blocks      deep 480 x 153 below the waterline (the identity ground) · marker 192 x 56 (a changed value) · ink 168 x 8 and 112 x 8 (said lines above the line) — about 30% of 960 x 288
+  arrangement one wide deep field rising to the waterline across the whole box, satellites above and on it, all left edges on one line at x = 64
+  pattern     the literal motif, from "what was said sits above a line, what it means sits below it": three swells of the waterline repeated below it at a 40 px pitch in deep-2
+  scales      sides and offsets in space-2 (8 px) multiples; left edge 64 = space-8 x 2; corners radius-none (marks are square); waterline path from the Waterline component scaled 1.23 x
+-->
+<rect class="ink sq" x="64" y="56" width="168" height="8"/>
+<rect class="ink sq" x="64" y="80" width="112" height="8"/>
+<path class="deep" d="M0 135 C80 119 160 119 240 135 S400 151 480 135 L480 288 L0 288 Z"/>
+<path class="swell" d="M0 175 C80 159 160 159 240 175 S400 191 480 175"/>
+<path class="swell" d="M0 215 C80 199 160 199 240 215 S400 231 480 215"/>
+<path class="swell" d="M0 255 C80 239 160 239 240 255 S400 271 480 255"/>
+<rect class="marker sq" x="64" y="168" width="192" height="56"/>
+</svg>
+</div>
+<div class="words">
+<h1 class="name">Subtext</h1>
+<p class="tag">What was said, and what it means.</p>
+</div>
+</div>
+</body>
+</html>

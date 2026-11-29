@@ -1,0 +1,34 @@
+{"id": "probe-a-ja-01", "text": "佐藤さん、検証結果を水曜までに共有してもらえますか", "lang": "ja", "pins": [{"kind": "request"}, {"kind": "name"}, {"kind": "deadline", "due": "2026-11-25"}]}
+{"id": "probe-a-ja-02", "text": "田中さん えーと 請求書を木曜までに送っといてください", "lang": "ja", "pins": [{"kind": "request"}, {"kind": "name"}, {"kind": "deadline", "due": "2026-11-26"}]}
+{"id": "probe-a-ja-03", "text": "どなたか共有フォルダを整理していただけると助かります", "lang": "ja", "pins": [{"kind": "request"}]}
+{"id": "probe-a-ja-04", "text": "申請書は二十八日必着です", "lang": "ja", "pins": [{"kind": "deadline", "due": "2026-11-28"}]}
+{"id": "probe-a-ja-05", "text": "回答期限は十二月四日です", "lang": "ja", "pins": [{"kind": "deadline", "due": "2026-12-04"}]}
+{"id": "probe-a-ja-06", "text": "来場者は三百五十人でした", "lang": "ja", "pins": [{"kind": "number", "numbers": [350]}]}
+{"id": "probe-a-ja-07", "text": "サーバー代は月に四万円ほどかかります", "lang": "ja", "pins": [{"kind": "number", "numbers": [40000]}]}
+{"id": "probe-a-ja-08", "text": "山本先生が草稿を見てくださるそうです", "lang": "ja", "pins": [{"kind": "name"}]}
+{"id": "probe-a-ja-09", "text": "中村教授からコメントが届きました", "lang": "ja", "pins": [{"kind": "name"}]}
+{"id": "probe-a-ja-10", "text": "負荷試験に通れば出荷します", "lang": "ja", "pins": [{"kind": "condition"}]}
+{"id": "probe-a-ja-11", "text": "先方から異論が出ない限り、B案で進めます", "lang": "ja", "pins": [{"kind": "condition"}]}
+{"id": "probe-a-ja-12", "text": "凍結期間中は本番データベースに触らないでください", "lang": "ja", "pins": [{"kind": "request"}]}
+{"id": "probe-a-ja-13", "text": "すみません、四十ではなく十四でした", "lang": "ja", "pins": [{"kind": "correction", "numbers": [14]}]}
+{"id": "probe-a-ja-14", "text": "部屋は4Bです、あ、違います、4Dです", "lang": "ja", "pins": [{"kind": "correction"}]}
+{"id": "probe-a-ja-15", "text": "担当は田中さん、失礼、佐藤さんです", "lang": "ja", "pins": [{"kind": "correction"}, {"kind": "name"}, {"kind": "name"}]}
+{"id": "probe-a-ja-16", "text": "鈴木さん、新しい料金案についてご意見ありますか", "lang": "ja", "pins": [{"kind": "name"}, {"kind": "question_to_me"}]}
+{"id": "probe-a-ja-17", "text": "鈴木さんはどう見てますか", "lang": "ja", "pins": [{"kind": "name"}, {"kind": "question_to_me"}]}
+{"id": "probe-a-ja-18", "text": "業者から返事が来た人いますか", "lang": "ja", "pins": []}
+{"id": "probe-a-ja-19", "text": "皆さんお疲れさまでした", "lang": "ja", "pins": []}
+{"id": "probe-a-ja-20", "text": "はい、了解です", "lang": "ja", "pins": []}
+{"id": "probe-a-ja-21", "text": "前のロゴの方が良かった気がします", "lang": "ja", "pins": []}
+{"id": "probe-a-ja-22", "text": "この話は2019年にもしましたね", "lang": "ja", "pins": []}
+{"id": "probe-a-ja-23", "text": "社員番号の下四桁は4521です", "lang": "ja", "pins": []}
+{"id": "probe-a-ja-24", "text": "月曜のレビューまでにスライドを上げておいてください", "lang": "ja", "pins": [{"kind": "request"}, {"kind": "deadline", "due": "2026-11-23"}]}
+{"id": "probe-a-ja-25", "text": "契約のメールには私もCCに入れてください", "lang": "ja", "pins": [{"kind": "request"}]}
+{"id": "probe-a-ja-26", "text": "誰か落ちているビルドを見てもらえませんか", "lang": "ja", "pins": [{"kind": "request"}]}
+{"id": "probe-a-ja-27", "text": "予算が削られた場合は追加の試行を取りやめます", "lang": "ja", "pins": [{"kind": "condition"}]}
+{"id": "probe-a-ja-28", "text": "契約が締結でき次第、導入を始めます", "lang": "ja", "pins": [{"kind": "condition"}]}
+{"id": "probe-a-ja-29", "text": "チームは五人から十二人に増えました", "lang": "ja", "pins": [{"kind": "number", "numbers": [5, 12]}]}
+{"id": "probe-a-ja-30", "text": "大野部長が火曜中に数字を必要としています", "lang": "ja", "pins": [{"kind": "name"}, {"kind": "deadline", "due": "2026-11-24"}]}
+{"id": "probe-a-ja-31", "text": "三十じゃなくて十三です", "lang": "ja", "pins": [{"kind": "correction", "numbers": [13]}]}
+{"id": "probe-a-ja-32", "text": "えーと 予算は 一万二千円です", "lang": "ja", "pins": [{"kind": "number", "numbers": [12000]}]}
+{"id": "probe-a-ja-33", "text": "切り戻し手順なしでは何もリリースしません", "lang": "ja", "pins": [{"kind": "condition", "negated": true}]}
+{"id": "probe-a-ja-34", "text": "田中さん、朝会の進行を代わってもらえますか", "lang": "ja", "pins": [{"kind": "request"}, {"kind": "name"}]}

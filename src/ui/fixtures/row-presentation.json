@@ -1,0 +1,42 @@
+[
+  {
+    "text": "The rehearsal is in hall 6C. Sorry, 8D.",
+    "what": "The rehearsal is in hall 8D",
+    "previous": "6C"
+  },
+  {
+    "text": "The receipt is marked F2. Actually, F3.",
+    "what": "The receipt is marked F3",
+    "previous": "F2"
+  },
+  {
+    "text": "The drive holds 64 GB. Sorry, 96.",
+    "what": "The drive holds 96 GB",
+    "previous": "64 GB"
+  },
+  {
+    "text": "Noise fell by 30 percent. I meant 35 percent.",
+    "what": "Noise fell by 35%",
+    "previous": "30%"
+  },
+  {
+    "text": "Thursday, please. The courier will be there.",
+    "what": "Thursday, please. The courier will be there.",
+    "mark": "Thursday"
+  },
+  {
+    "text": "Tomorrow, please. The office closes early.",
+    "what": "Tomorrow, please. The office closes early.",
+    "mark": "Tomorrow"
+  },
+  {
+    "text": "9:30, please. The van gets here first.",
+    "what": "9:30, please. The van gets here first.",
+    "mark": "9:30"
+  },
+  {
+    "text": "Ten o'clock, please. The doors will open shortly after.",
+    "what": "Ten o'clock, please. The doors will open shortly after.",
+    "mark": "Ten o'clock"
+  }
+]

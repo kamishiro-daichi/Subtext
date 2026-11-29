@@ -1,0 +1,86 @@
+{
+  "src/practice/practice.css": {
+    "colour": 0,
+    "type": 0,
+    "spacing": 28,
+    "radius": 0
+  },
+  "src/practice/recap-view.css": {
+    "colour": 0,
+    "type": 0,
+    "spacing": 1,
+    "radius": 0
+  },
+  "src/practice/room-scene.css": {
+    "colour": 0,
+    "type": 0,
+    "spacing": 0,
+    "radius": 0
+  },
+  "src/style.css": {
+    "colour": 0,
+    "type": 0,
+    "spacing": 95,
+    "radius": 0
+  },
+  "src/ui/conversation-memo.css": {
+    "colour": 0,
+    "type": 0,
+    "spacing": 8,
+    "radius": 0
+  },
+  "src/ui/growth-zone.css": {
+    "colour": 0,
+    "type": 0,
+    "spacing": 6,
+    "radius": 0
+  },
+  "src/ui/growth.css": {
+    "colour": 0,
+    "type": 0,
+    "spacing": 6,
+    "radius": 0
+  },
+  "src/ui/live-glance.css": {
+    "colour": 0,
+    "type": 0,
+    "spacing": 12,
+    "radius": 0
+  },
+  "src/ui/overlays.css": {
+    "colour": 0,
+    "type": 0,
+    "spacing": 0,
+    "radius": 0
+  },
+  "src/ui/paste.css": {
+    "colour": 0,
+    "type": 0,
+    "spacing": 0,
+    "radius": 0
+  },
+  "src/ui/toast.css": {
+    "colour": 0,
+    "type": 0,
+    "spacing": 0,
+    "radius": 0
+  },
+  "src/ui/translation.css": {
+    "colour": 0,
+    "type": 0,
+    "spacing": 1,
+    "radius": 0
+  },
+  "src/ui/twin-profile.css": {
+    "colour": 0,
+    "type": 0,
+    "spacing": 6,
+    "radius": 0
+  },
+  "src/ui/twin-setup.css": {
+    "colour": 0,
+    "type": 0,
+    "spacing": 5,
+    "radius": 0
+  }
+}

@@ -1,0 +1,6 @@
+.row-translation { grid-column: 1 / -1; min-inline-size: 0; }
+.translation-toggle { min-inline-size: 44px; min-block-size: 44px; font-size: var(--t-meta); }
+.translation-output { margin-block-end: .45rem; overflow-wrap: anywhere; }
+.row-translation-text { margin: 0; }
+.practice-end li:has(> .row-translation > button[title]) { position: relative; padding-inline-end: var(--space-12); }
+.practice-end li > .row-translation > .translation-toggle[title] { position: absolute; inset-inline-end: 0; inset-block-start: 0; }

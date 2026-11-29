@@ -1,0 +1,41 @@
+.practice-recap-intro,
+.practice-ai-recap,
+.practice-ai-lines,
+.practice-ai-glosses {
+  display: grid;
+  gap: 0.65rem;
+}
+
+.practice-recap-intro > button {
+  justify-self: start;
+}
+
+.practice-ai-recap {
+  margin-block-start: var(--space-4);
+  padding-block-start: var(--space-3);
+  border-block-start: 1px solid var(--rule);
+}
+
+.practice-ai-lines {
+  padding: 0;
+  list-style: none;
+}
+
+.practice-ai-lines > li {
+  overflow-wrap: anywhere;
+}
+
+.practice-ai-provenance {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.practice-ai-glosses dt {
+  font-weight: 700;
+}
+
+.practice-ai-glosses dd {
+  margin: 0;
+}

@@ -1,0 +1,18 @@
+.growth-page { width: min(100%, 76rem); margin-inline: auto; padding: 1.4rem var(--gutter) var(--space-12); }
+.growth-page h1 { font-size: var(--t-title); }
+.memories { margin-block-start: 1.6rem; }
+.memories h2 { margin-block-end: var(--space-3); }
+.memory { display: grid; grid-template-columns: minmax(8rem, 0.3fr) 1fr auto; gap: 0.45rem var(--space-4); align-items: baseline; border-block-start: 1px solid var(--rule); padding-block: var(--space-4); }
+.memory :is(ul,.memory-note,.button-row,.memory-edit), .memory > p:not(.memory-meta) { grid-column: 2 / -1; }
+.memory > h3 { min-inline-size: 0; overflow-wrap: anywhere; }
+.memory-practice-label { margin-inline-end: 0.6rem; }
+.memory-note { padding-inline-start: var(--space-4); border-inline-start: 2px solid var(--ink); }
+.memory-field { display: grid; gap: 0.3rem; max-width: 36rem; }
+.memory-field input { min-height: 44px; width: 100%; }
+.memory-edit, .memory-prompt { display: grid; gap: 0.8rem; }
+.memory-prompt { padding: var(--space-4) var(--gutter); border-block: 1px solid var(--rule); }
+.memory-edit[hidden] { display: none; }
+@media (max-width: 47.99rem) {
+  .memory { grid-template-columns: minmax(0, 1fr); }
+  .memory > * { grid-column: 1 !important; }
+}

@@ -1,0 +1,34 @@
+{"id": "probe-a-en-01", "text": "Avery, can you get the test report to me by Wednesday?", "lang": "en", "pins": [{"kind": "request"}, {"kind": "name"}, {"kind": "deadline", "due": "2026-11-25"}]}
+{"id": "probe-a-en-02", "text": "rin could you um send the invoice by thursday", "lang": "en", "pins": [{"kind": "request"}, {"kind": "name"}, {"kind": "deadline", "due": "2026-11-26"}]}
+{"id": "probe-a-en-03", "text": "I'd appreciate it if someone could clean up the shared drive", "lang": "en", "pins": [{"kind": "request"}]}
+{"id": "probe-a-en-04", "text": "The proposal has to be in by the twenty-eighth", "lang": "en", "pins": [{"kind": "deadline", "due": "2026-11-28"}]}
+{"id": "probe-a-en-05", "text": "we have until december fourth to respond", "lang": "en", "pins": [{"kind": "deadline", "due": "2026-12-04"}]}
+{"id": "probe-a-en-06", "text": "Attendance was up eighteen percent over last quarter", "lang": "en", "pins": [{"kind": "number", "numbers": [0.18]}]}
+{"id": "probe-a-en-07", "text": "The server costs about four hundred dollars a month", "lang": "en", "pins": [{"kind": "number", "numbers": [400]}]}
+{"id": "probe-a-en-08", "text": "Dr. Hale is going to review the draft", "lang": "en", "pins": [{"kind": "name"}]}
+{"id": "probe-a-en-09", "text": "Professor Nakamura sent her comments this morning", "lang": "en", "pins": [{"kind": "name"}]}
+{"id": "probe-a-en-10", "text": "We'll ship provided the load test passes", "lang": "en", "pins": [{"kind": "condition"}]}
+{"id": "probe-a-en-11", "text": "Unless the client objects, we go with option B", "lang": "en", "pins": [{"kind": "condition"}]}
+{"id": "probe-a-en-12", "text": "Nobody touches the production database during the freeze", "lang": "en", "pins": [{"kind": "condition"}]}
+{"id": "probe-a-en-13", "text": "Sorry, I said forty, I meant fourteen", "lang": "en", "pins": [{"kind": "correction", "numbers": [14]}]}
+{"id": "probe-a-en-14", "text": "The room is 4B, scratch that, 4D", "lang": "en", "pins": [{"kind": "correction"}]}
+{"id": "probe-a-en-15", "text": "It's Rin, sorry, Avery who owns that ticket", "lang": "en", "pins": [{"kind": "correction"}, {"kind": "name"}, {"kind": "name"}]}
+{"id": "probe-a-en-16", "text": "Mika, what's your take on the new pricing?", "lang": "en", "pins": [{"kind": "name"}, {"kind": "question_to_me"}]}
+{"id": "probe-a-en-17", "text": "mika do you have a view on this", "lang": "en", "pins": [{"kind": "name"}, {"kind": "question_to_me"}]}
+{"id": "probe-a-en-18", "text": "Did anyone hear back from the vendor?", "lang": "en", "pins": []}
+{"id": "probe-a-en-19", "text": "Thanks everyone, that was a good session", "lang": "en", "pins": []}
+{"id": "probe-a-en-20", "text": "yeah okay sounds good", "lang": "en", "pins": []}
+{"id": "probe-a-en-21", "text": "I think the old logo looked better", "lang": "en", "pins": []}
+{"id": "probe-a-en-22", "text": "We talked about this back in 2019", "lang": "en", "pins": []}
+{"id": "probe-a-en-23", "text": "My badge number ends in 4521", "lang": "en", "pins": []}
+{"id": "probe-a-en-24", "text": "Please make sure the slides are uploaded before the review on Monday", "lang": "en", "pins": [{"kind": "request"}, {"kind": "deadline", "due": "2026-11-23"}]}
+{"id": "probe-a-en-25", "text": "Remember to cc me on the contract email", "lang": "en", "pins": [{"kind": "request"}]}
+{"id": "probe-a-en-26", "text": "can someone take a look at the failing build", "lang": "en", "pins": [{"kind": "request"}]}
+{"id": "probe-a-en-27", "text": "If the budget is cut, we drop the extra pilot", "lang": "en", "pins": [{"kind": "condition"}]}
+{"id": "probe-a-en-28", "text": "Once the contract is signed we can start onboarding", "lang": "en", "pins": [{"kind": "condition"}]}
+{"id": "probe-a-en-29", "text": "The team grew from five to twelve people", "lang": "en", "pins": [{"kind": "number", "numbers": [5, 12]}]}
+{"id": "probe-a-en-30", "text": "Ms. Ortega needs the figures by end of day Tuesday", "lang": "en", "pins": [{"kind": "name"}, {"kind": "deadline", "due": "2026-11-24"}]}
+{"id": "probe-a-en-31", "text": "it's not thirty it's thirteen", "lang": "en", "pins": [{"kind": "correction", "numbers": [13]}]}
+{"id": "probe-a-en-32", "text": "um so the the budget is twelve thousand", "lang": "en", "pins": [{"kind": "number", "numbers": [12000]}]}
+{"id": "probe-a-en-33", "text": "We don't ship anything without a rollback plan", "lang": "en", "pins": [{"kind": "condition", "negated": true}]}
+{"id": "probe-a-en-34", "text": "Avery, would you be able to cover for me at the stand-up?", "lang": "en", "pins": [{"kind": "request"}, {"kind": "name"}]}

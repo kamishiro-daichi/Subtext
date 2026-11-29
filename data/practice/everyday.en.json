@@ -1,0 +1,499 @@
+{
+  "version": 1,
+  "lang": "en",
+  "scenario": "everyday",
+  "title": "Weekend plans",
+  "note": "Fictional everyday conversation among friends. All people and places are invented. {name} is replaced with the user's name, or Sam. 'expect' lists pin kinds the rules must produce (a subset); 'absent' lists kinds they must not produce. A corrected value is carried by the correction pin. 'phrases' are indirect phrases that must exist in data/dict/en.json as kind 'phrase' with a 'usually means' gloss; they count as Words load. 'errors' gives, for each wrong option, the failure it points to: kept_old_value = Changes, other_figure = Figures, other_condition = Logic, other_item = Words, took_literally = Words (the literal reading of an indirect phrase); null marks the right answer. The characters Jordan, Priya and Leo are registered names during the practice.",
+  "characters": [
+    {
+      "id": "jordan",
+      "name": "Jordan",
+      "voice": 0,
+      "pitch": 1.0,
+      "role": "friend"
+    },
+    {
+      "id": "priya",
+      "name": "Priya",
+      "voice": 1,
+      "pitch": 1.15,
+      "role": "friend"
+    },
+    {
+      "id": "leo",
+      "name": "Leo",
+      "voice": 2,
+      "pitch": 0.9,
+      "role": "friend"
+    }
+  ],
+  "rounds": [
+    {
+      "id": "e1",
+      "title": "Making plans",
+      "rate": 1.0,
+      "help": false,
+      "lines": [
+        {
+          "id": "e1-1",
+          "speaker": "jordan",
+          "text": "So, are we still on for Saturday? Priya, can you book the table for 7 p.m.?",
+          "expect": [
+            "request",
+            "name"
+          ],
+          "absent": [
+            "number"
+          ]
+        },
+        {
+          "id": "e1-2",
+          "speaker": "priya",
+          "text": "Sure. It's twenty-five dollars each, so bring cash.",
+          "expect": [
+            "number"
+          ]
+        },
+        {
+          "id": "e1-3",
+          "speaker": "leo",
+          "text": "Seven? I thought we said eight.",
+          "expect": []
+        },
+        {
+          "id": "e1-4",
+          "speaker": "jordan",
+          "text": "No, seven. Actually, make it seven thirty, it's packed before then.",
+          "expect": [
+            "correction"
+          ]
+        },
+        {
+          "id": "e1-5",
+          "speaker": "priya",
+          "text": "{name}, can you pick up the cake on the way? It's under my name.",
+          "expect": [
+            "question_to_me",
+            "request"
+          ],
+          "addressed": true,
+          "replies": [
+            "Sure, I'll get it.",
+            "Sorry, I can't."
+          ]
+        },
+        {
+          "id": "e1-6",
+          "speaker": "leo",
+          "text": "We'll sit outside only if it doesn't rain.",
+          "expect": [
+            "condition"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "e1-q1",
+          "target": "e1-4",
+          "question": "What time is the table now?",
+          "options": [
+            "Seven thirty",
+            "Seven",
+            "Eight"
+          ],
+          "answer": 0,
+          "errors": [
+            null,
+            "kept_old_value",
+            "other_figure"
+          ],
+          "accept": {
+            "words": [
+              "seven thirty",
+              "7:30",
+              "half past seven"
+            ]
+          }
+        },
+        {
+          "id": "e1-q2",
+          "target": "e1-2",
+          "question": "How much should each person bring?",
+          "options": [
+            "25 dollars",
+            "7 dollars",
+            "30 dollars"
+          ],
+          "answer": 0,
+          "errors": [
+            null,
+            "other_figure",
+            "other_figure"
+          ],
+          "accept": {
+            "numbers": [
+              25
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "e2",
+      "title": "Between the lines",
+      "rate": 1.1,
+      "help": false,
+      "lines": [
+        {
+          "id": "e2-1",
+          "speaker": "leo",
+          "text": "Honestly, the new place is a bit pricey for me.",
+          "expect": [],
+          "phrases": [
+            "a bit pricey for me"
+          ]
+        },
+        {
+          "id": "e2-2",
+          "speaker": "jordan",
+          "text": "Let's play it by ear and decide on the day.",
+          "expect": [],
+          "phrases": [
+            "play it by ear"
+          ]
+        },
+        {
+          "id": "e2-3",
+          "speaker": "priya",
+          "text": "I might be a little late, I have a thing at six.",
+          "expect": [],
+          "absent": [
+            "number"
+          ],
+          "phrases": [
+            "I might be a little late"
+          ]
+        },
+        {
+          "id": "e2-4",
+          "speaker": "leo",
+          "text": "I'll see if I can make it.",
+          "expect": [],
+          "phrases": [
+            "I'll see if I can make it"
+          ]
+        },
+        {
+          "id": "e2-5",
+          "speaker": "jordan",
+          "text": "{name}, are you okay with splitting the bill?",
+          "expect": [
+            "question_to_me"
+          ],
+          "addressed": true,
+          "replies": [
+            "Sure, let's split it.",
+            "I'd rather pay for what I order."
+          ]
+        },
+        {
+          "id": "e2-6",
+          "speaker": "priya",
+          "text": "Don't go to any trouble with the cake, anything is fine.",
+          "expect": [],
+          "phrases": [
+            "don't go to any trouble"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "e2-q1",
+          "target": "e2-1",
+          "question": "What does Leo probably mean about the new place?",
+          "options": [
+            "He would rather go somewhere cheaper",
+            "He thinks it is good value",
+            "He has already paid"
+          ],
+          "answer": 0,
+          "errors": [
+            null,
+            "took_literally",
+            "other_item"
+          ],
+          "accept": {
+            "words": [
+              "cheaper",
+              "too expensive",
+              "somewhere else"
+            ]
+          }
+        },
+        {
+          "id": "e2-q2",
+          "target": "e2-4",
+          "question": "Is Leo coming?",
+          "options": [
+            "Maybe not, he is unsure",
+            "Yes, for sure",
+            "No, he said he can't"
+          ],
+          "answer": 0,
+          "errors": [
+            null,
+            "took_literally",
+            "other_item"
+          ],
+          "accept": {
+            "words": [
+              "maybe",
+              "not sure",
+              "unsure",
+              "might not"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "round3": {
+    "title": "With Subtext",
+    "rate": 1.15,
+    "help": true,
+    "choose": "Pick the variant whose focus dimensions have the higher mean relative tendency (delta) in the listener model after rounds 1 and 2; on a tie pick e3a.",
+    "variants": [
+      {
+        "id": "e3a",
+        "focus": [
+          "figures",
+          "changes"
+        ],
+        "lines": [
+          {
+            "id": "e3a-1",
+            "speaker": "jordan",
+            "text": "The table is for five people, not six.",
+            "expect": [
+              "correction"
+            ]
+          },
+          {
+            "id": "e3a-2",
+            "speaker": "priya",
+            "text": "The cake shop closes at six. Sorry, five thirty on Saturdays.",
+            "expect": [
+              "correction"
+            ]
+          },
+          {
+            "id": "e3a-3",
+            "speaker": "leo",
+            "text": "Parking is about eight dollars an hour.",
+            "expect": [
+              "number"
+            ]
+          },
+          {
+            "id": "e3a-4",
+            "speaker": "jordan",
+            "text": "Priya, text everyone the address by Friday.",
+            "expect": [
+              "request",
+              "name",
+              "deadline"
+            ]
+          },
+          {
+            "id": "e3a-5",
+            "speaker": "priya",
+            "text": "We can walk there as long as it's not raining.",
+            "expect": [
+              "condition"
+            ]
+          },
+          {
+            "id": "e3a-6",
+            "speaker": "jordan",
+            "text": "{name}, can you get there by seven? Actually, seven fifteen is fine.",
+            "expect": [
+              "question_to_me",
+              "request",
+              "correction"
+            ],
+            "addressed": true,
+            "replies": [
+              "Seven fifteen works.",
+              "I'll be a bit later."
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "e3a-q1",
+            "target": "e3a-2",
+            "question": "When does the cake shop close on Saturday?",
+            "options": [
+              "Five thirty",
+              "Six",
+              "Seven"
+            ],
+            "answer": 0,
+            "errors": [
+              null,
+              "kept_old_value",
+              "other_figure"
+            ],
+            "accept": {
+              "words": [
+                "five thirty",
+                "5:30",
+                "half past five"
+              ]
+            }
+          },
+          {
+            "id": "e3a-q2",
+            "target": "e3a-6",
+            "question": "When do you need to get there?",
+            "options": [
+              "Seven fifteen",
+              "Seven",
+              "Six"
+            ],
+            "answer": 0,
+            "errors": [
+              null,
+              "kept_old_value",
+              "other_figure"
+            ],
+            "accept": {
+              "words": [
+                "seven fifteen",
+                "7:15",
+                "quarter past seven"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "e3b",
+        "focus": [
+          "words",
+          "logic"
+        ],
+        "lines": [
+          {
+            "id": "e3b-1",
+            "speaker": "leo",
+            "text": "I'm easy, wherever you like.",
+            "expect": [],
+            "phrases": [
+              "I'm easy"
+            ]
+          },
+          {
+            "id": "e3b-2",
+            "speaker": "priya",
+            "text": "We won't book a cab unless it's pouring.",
+            "expect": [
+              "condition"
+            ]
+          },
+          {
+            "id": "e3b-3",
+            "speaker": "jordan",
+            "text": "That's an interesting choice of dessert.",
+            "expect": [],
+            "phrases": [
+              "that's an interesting choice"
+            ]
+          },
+          {
+            "id": "e3b-4",
+            "speaker": "leo",
+            "text": "Fair enough, let's skip the second place then.",
+            "expect": [],
+            "phrases": [
+              "fair enough"
+            ]
+          },
+          {
+            "id": "e3b-5",
+            "speaker": "priya",
+            "text": "Please don't order for me until I get there.",
+            "expect": [
+              "request",
+              "condition"
+            ]
+          },
+          {
+            "id": "e3b-6",
+            "speaker": "jordan",
+            "text": "{name}, it's getting late, should we call it a night?",
+            "expect": [
+              "question_to_me"
+            ],
+            "phrases": [
+              "it's getting late"
+            ],
+            "addressed": true,
+            "replies": [
+              "Yes, let's head home.",
+              "One more drink?"
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "e3b-q1",
+            "target": "e3b-3",
+            "question": "What does Jordan probably think of the dessert?",
+            "options": [
+              "He is not sure it is a good choice",
+              "He loves it",
+              "He made it"
+            ],
+            "answer": 0,
+            "errors": [
+              null,
+              "took_literally",
+              "other_item"
+            ],
+            "accept": {
+              "words": [
+                "not sure",
+                "doesn't like",
+                "bad choice"
+              ]
+            }
+          },
+          {
+            "id": "e3b-q2",
+            "target": "e3b-5",
+            "question": "What has to happen before anyone orders for Priya?",
+            "options": [
+              "She arrives",
+              "It starts raining",
+              "The cab comes"
+            ],
+            "answer": 0,
+            "errors": [
+              null,
+              "other_condition",
+              "other_condition"
+            ],
+            "accept": {
+              "words": [
+                "arrives",
+                "gets there",
+                "she comes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

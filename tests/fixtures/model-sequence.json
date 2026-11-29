@@ -1,0 +1,77 @@
+{
+  "setup": ["figures", "changes", "figures"],
+  "steps": [
+    { "type": "conversation", "at": 1795262400000 },
+    { "type": "silence", "slots": [
+      { "dimension": "figures", "load": 1.5, "backlog": 0 },
+      { "dimension": "logic", "load": 1, "backlog": 0 }
+    ] },
+    { "type": "diagnostic", "slot": { "dimension": "words", "load": 1.06, "backlog": 0.4 }, "missed": false },
+    { "type": "diagnostic", "slot": { "dimension": "changes", "load": 1.5, "backlog": 0.78 }, "missed": true },
+    { "type": "part", "slot": { "dimension": "figures", "load": 1, "backlog": 0.78 }, "missed": true },
+    { "type": "rewind", "slots": [
+      { "dimension": "pace", "load": 0.4, "backlog": 0.78 },
+      { "dimension": "changes", "load": 1.5, "backlog": 0.78 },
+      { "dimension": "words", "load": 1, "backlog": 1.48 },
+      { "dimension": "logic", "load": 1.5, "backlog": 1.48 }
+    ] },
+    { "type": "conversation", "at": 1795642560000 },
+    { "type": "repair", "slot": { "dimension": "logic", "load": 1, "backlog": 0 }, "missed": true },
+    { "type": "silence", "slots": [
+      { "dimension": "pace", "load": 1, "backlog": 0.45 },
+      { "dimension": "figures", "load": 1, "backlog": 0.45 }
+    ] },
+    { "type": "diagnostic", "slot": { "dimension": "changes", "load": 1, "backlog": 0.82 }, "missed": false }
+  ],
+  "reference": {
+    "means": {
+      "words": -0.004105015754961319,
+      "figures": 0.48630533642116924,
+      "logic": 0.26914381360838097,
+      "changes": 0.5282171562313046,
+      "pace": -0.05029596033299913,
+      "m": -1.2744491861328353
+    },
+    "precision": {
+      "words": 2.3074576882362976,
+      "figures": 2.4315078779849397,
+      "logic": 2.4314369386123236,
+      "changes": 2.6189920546256866,
+      "pace": 2.321133963350865,
+      "m": 1.9754990299461535
+    },
+    "evidence": {
+      "words": {
+        "misses": 0.1275493243212204,
+        "directMisses": 0,
+        "successes": 1.0,
+        "seen": 1.1275493243212205
+      },
+      "figures": {
+        "misses": 0.8,
+        "directMisses": 1,
+        "successes": 0.0,
+        "seen": 2.8
+      },
+      "logic": {
+        "misses": 0.9702705423934459,
+        "directMisses": 1,
+        "successes": 0.0,
+        "seen": 1.970270542393446
+      },
+      "changes": {
+        "misses": 1.2262683326053045,
+        "directMisses": 1,
+        "successes": 1.0,
+        "seen": 2.2262683326053043
+      },
+      "pace": {
+        "misses": 0.07591180068002928,
+        "directMisses": 0,
+        "successes": 0.0,
+        "seen": 1.0759118006800292
+      }
+    },
+    "lastConversationAt": 1795642560000
+  }
+}

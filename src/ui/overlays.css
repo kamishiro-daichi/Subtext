@@ -1,0 +1,24 @@
+.source-latest {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-3);
+}
+
+.source-states {
+  display: grid;
+  gap: var(--space-3);
+  margin: 0 0 var(--space-4);
+}
+
+.source-states dt { font-weight: 700; }
+.source-states dd { margin: 0; }
+
+.term-sheet .hint-stages { margin-block: 0 var(--space-4); }
+.term-sheet .hint-stage { margin: 0; }
+
+.sheet .toast-region {
+  position: static;
+  inline-size: 100%;
+  margin-block-start: var(--space-3);
+}
+.sheet .toast-region:empty { margin: 0; }

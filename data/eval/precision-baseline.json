@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "precision": {
+    "en": {
+      "request": {
+        "matched": 54,
+        "predicted": 54
+      },
+      "deadline": {
+        "matched": 34,
+        "predicted": 34
+      },
+      "number": {
+        "matched": 33,
+        "predicted": 33
+      },
+      "name": {
+        "matched": 28,
+        "predicted": 28
+      },
+      "condition": {
+        "matched": 27,
+        "predicted": 27
+      },
+      "correction": {
+        "matched": 38,
+        "predicted": 38
+      },
+      "question_to_me": {
+        "matched": 7,
+        "predicted": 7
+      }
+    },
+    "ja": {
+      "request": {
+        "matched": 40,
+        "predicted": 40
+      },
+      "deadline": {
+        "matched": 33,
+        "predicted": 33
+      },
+      "number": {
+        "matched": 15,
+        "predicted": 15
+      },
+      "name": {
+        "matched": 20,
+        "predicted": 20
+      },
+      "condition": {
+        "matched": 21,
+        "predicted": 21
+      },
+      "correction": {
+        "matched": 23,
+        "predicted": 23
+      },
+      "question_to_me": {
+        "matched": 6,
+        "predicted": 6
+      }
+    },
+    "all": {
+      "request": {
+        "matched": 94,
+        "predicted": 94
+      },
+      "deadline": {
+        "matched": 67,
+        "predicted": 67
+      },
+      "number": {
+        "matched": 48,
+        "predicted": 48
+      },
+      "name": {
+        "matched": 48,
+        "predicted": 48
+      },
+      "condition": {
+        "matched": 48,
+        "predicted": 48
+      },
+      "correction": {
+        "matched": 61,
+        "predicted": 61
+      },
+      "question_to_me": {
+        "matched": 13,
+        "predicted": 13
+      }
+    }
+  }
+}

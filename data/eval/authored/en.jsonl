@@ -1,0 +1,229 @@
+{"id":"en-01","text":"Mika can you send the vendor estimate by next Thursday?","lang":"en","pins":[{"kind":"request"},{"kind":"deadline","due":"2026-11-26"},{"kind":"name"},{"kind":"question_to_me"}]}
+{"id":"en-02","text":"Could you book the review room by tomorrow","lang":"en","pins":[{"kind":"request"},{"kind":"deadline","due":"2026-11-22"}]}
+{"id":"en-03","text":"Please move the kickoff to a bigger room.","lang":"en","pins":[{"kind":"request"}]}
+{"id":"en-04","text":"I need you to share the draft by EOD","lang":"en","pins":[{"kind":"request"},{"kind":"deadline","due":"2026-11-21"}]}
+{"id":"en-05","text":"Can you see the projector?","lang":"en","pins":[]}
+{"id":"en-06","text":"Avery please post the agenda no later than Monday","lang":"en","pins":[{"kind":"request"},{"kind":"deadline","due":"2026-11-23"},{"kind":"name"}]}
+{"id":"en-07","text":"Thanks everyone","lang":"en","pins":[]}
+{"id":"en-08","text":"Mika what do you think about the outline","lang":"en","pins":[{"kind":"name"},{"kind":"question_to_me"}]}
+{"id":"en-09","text":"What do you think of the proposal?","lang":"en","pins":[{"kind":"question_to_me"}]}
+{"id":"en-10","text":"Rin what do you think of the proposal?","lang":"en","pins":[{"kind":"name"}]}
+{"id":"en-11","text":"Ms. Rowan will lead the walkthrough.","lang":"en","pins":[{"kind":"name"}]}
+{"id":"en-12","text":"The word apple appears in the sample.","lang":"en","pins":[]}
+{"id":"en-13","text":"The delivery is due at the end of the month.","lang":"en","pins":[{"kind":"deadline","due":"2026-11-30"}]}
+{"id":"en-14","text":"We had finished by yesterday.","lang":"en","pins":[]}
+{"id":"en-15","text":"The room is free tomorrow.","lang":"en","pins":[]}
+{"id":"en-16","text":"The checklist is due by December 4.","lang":"en","pins":[{"kind":"deadline","due":"2026-12-04"}]}
+{"id":"en-17","text":"By the way the mockup is on the wall","lang":"en","pins":[]}
+{"id":"en-18","text":"The exhibit runs until next Friday.","lang":"en","pins":[]}
+{"id":"en-19","text":"The budget cap is 12k dollars.","lang":"en","pins":[{"kind":"number","numbers":[12000]}]}
+{"id":"en-20","text":"The campaign reached 2.5 million views.","lang":"en","pins":[{"kind":"number","numbers":[2500000]}]}
+{"id":"en-21","text":"The completion rate is 25 percent.","lang":"en","pins":[{"kind":"number","numbers":[0.25]}]}
+{"id":"en-22","text":"This build is 3x faster.","lang":"en","pins":[{"kind":"number","numbers":[3]}]}
+{"id":"en-23","text":"There are six reviewers.","lang":"en","pins":[{"kind":"number","numbers":[6]}]}
+{"id":"en-24","text":"We ordered twenty-one chairs.","lang":"en","pins":[{"kind":"number","numbers":[21]}]}
+{"id":"en-25","text":"The range is 12 to 15 attendees.","lang":"en","pins":[{"kind":"number","numbers":[12,15]}]}
+{"id":"en-26","text":"Budget: 1,250.50 dollars.","lang":"en","pins":[{"kind":"number","numbers":[1250.5]}]}
+{"id":"en-27","text":"The room was quiet.","lang":"en","pins":[]}
+{"id":"en-28","text":"Two-factor authentication is enabled.","lang":"en","pins":[]}
+{"id":"en-29","text":"Please send the bundle only if Legal approves.","lang":"en","pins":[{"kind":"request"},{"kind":"condition"}]}
+{"id":"en-30","text":"We will ship unless the audit fails","lang":"en","pins":[{"kind":"condition"}]}
+{"id":"en-31","text":"Do not merge the patch","lang":"en","pins":[{"kind":"request","negated":true}]}
+{"id":"en-32","text":"If the build passes we can publish","lang":"en","pins":[{"kind":"condition"}]}
+{"id":"en-33","text":"This update is only for the test team.","lang":"en","pins":[]}
+{"id":"en-34","text":"Yes the update finished","lang":"en","pins":[]}
+{"id":"en-35","text":"We’re not sending the invoice.","lang":"en","pins":[{"kind":"condition","negated":true}]}
+{"id":"en-36","text":"Actually make that next Wednesday.","lang":"en","pins":[{"kind":"correction","due":"2026-11-25"}]}
+{"id":"en-37","text":"Sorry make that 18 invitations.","lang":"en","pins":[{"kind":"correction","numbers":[18]}]}
+{"id":"en-38","text":"I mean the staging server","lang":"en","pins":[]}
+{"id":"en-39","text":"Scratch that let's use the spare room.","lang":"en","pins":[{"kind":"correction"}]}
+{"id":"en-40","text":"Sorry to interrupt.","lang":"en","pins":[]}
+{"id":"en-41","text":"The button says correct.","lang":"en","pins":[]}
+{"id":"en-42","text":"Actually that's an interesting point.","lang":"en","pins":[]}
+{"id":"en-43","text":"Avery can you send 4 briefs if approval arrives","lang":"en","pins":[{"kind":"request"},{"kind":"name"},{"kind":"number","numbers":[4]},{"kind":"condition"}]}
+{"id":"en-44","text":"Mika, is the mockup ready?","lang":"en","pins":[{"kind":"name"},{"kind":"question_to_me"}]}
+{"id":"en-45","text":"Can Rin join the call","lang":"en","pins":[{"kind":"name"}]}
+{"id":"en-46","text":"Mika will send the wireframes","lang":"en","pins":[{"kind":"name"}]}
+{"id":"en-47","text":"See Appendix 2.","lang":"en","pins":[]}
+{"id":"en-48","text":"We met last Friday for the briefing.","lang":"en","pins":[]}
+{"id":"en-49","text":"The first draft is ready.","lang":"en","pins":[]}
+{"id":"en-50","text":"We will accept the file only if it is under five megabytes.","lang":"en","pins":[{"kind":"condition"},{"kind":"number","numbers":[5]}]}
+{"id":"en-51","text":"The revised rate sheet is due by the seventh of December.","lang":"en","pins":[{"kind":"deadline","due":"2026-12-07"}]}
+{"id":"en-52","text":"Please submit the crate inventory by December seventeenth.","lang":"en","pins":[{"kind":"request"},{"kind":"deadline","due":"2026-12-17"}]}
+{"id":"en-53","text":"The purchase order is due by the twenty-fourth.","lang":"en","pins":[{"kind":"deadline","due":"2026-11-24"}]}
+{"id":"en-54","text":"The license paperwork is due no later than the twelfth.","lang":"en","pins":[{"kind":"deadline","due":"2026-12-12"}]}
+{"id":"en-55","text":"We have until Tuesday to update the directory.","lang":"en","pins":[{"kind":"deadline","due":"2026-11-24"}]}
+{"id":"en-56","text":"The account team has until next Wednesday to reply.","lang":"en","pins":[{"kind":"deadline","due":"2026-11-25"}]}
+{"id":"en-57","text":"The margin file is due before Thursday.","lang":"en","pins":[{"kind":"deadline","due":"2026-11-26"}]}
+{"id":"en-58","text":"Please bring the key before Sunday.","lang":"en","pins":[{"kind":"request"},{"kind":"deadline","due":"2026-11-22"}]}
+{"id":"en-59","text":"The floor map is due no later than Friday.","lang":"en","pins":[{"kind":"deadline","due":"2026-11-27"}]}
+{"id":"en-60","text":"The vendor needs the receipt no later than Mon.","lang":"en","pins":[{"kind":"deadline","due":"2026-11-23"}]}
+{"id":"en-61","text":"Please file the incident summary before lunch.","lang":"en","pins":[{"kind":"request"},{"kind":"deadline"}]}
+{"id":"en-62","text":"The new badge list is due before lunch.","lang":"en","pins":[{"kind":"deadline"}]}
+{"id":"en-63","text":"The printer booking closes by noon on Monday.","lang":"en","pins":[{"kind":"deadline","due":"2026-11-23"}]}
+{"id":"en-64","text":"Can someone return the spare cables by noon?","lang":"en","pins":[{"kind":"request"},{"kind":"deadline"}]}
+{"id":"en-65","text":"The quote is due by end of day Tuesday.","lang":"en","pins":[{"kind":"deadline","due":"2026-11-24"}]}
+{"id":"en-66","text":"We need the response by the end of the day.","lang":"en","pins":[{"kind":"deadline","due":"2026-11-21"}]}
+{"id":"en-67","text":"The property checklist is due by end of week.","lang":"en","pins":[{"kind":"deadline"}]}
+{"id":"en-68","text":"Please have the camera list ready by EOW.","lang":"en","pins":[{"kind":"request"},{"kind":"deadline"}]}
+{"id":"en-69","text":"The moderation notes are due by COB Wed.","lang":"en","pins":[{"kind":"deadline","due":"2026-11-25","dueText":"COB Wed"}]}
+{"id":"en-70","text":"Please get the spreadsheet back by EOD Fri.","lang":"en","pins":[{"kind":"request"},{"kind":"deadline","due":"2026-11-27","dueText":"EOD Fri"}]}
+{"id":"en-71","text":"The wrap-up invoice is due at EOM.","lang":"en","pins":[{"kind":"deadline","due":"2026-11-30"}]}
+{"id":"en-72","text":"Could you clear the open tickets by EOM?","lang":"en","pins":[{"kind":"request"},{"kind":"deadline","due":"2026-11-30"}]}
+{"id":"en-73","text":"It would be great if you could update the help page.","lang":"en","pins":[{"kind":"request"}]}
+{"id":"en-74","text":"It'd be great if you could run the export first.","lang":"en","pins":[{"kind":"request"}]}
+{"id":"en-75","text":"Would you mind confirming the catering list?","lang":"en","pins":[{"kind":"request"}]}
+{"id":"en-76","text":"Would you mind resetting the room display?","lang":"en","pins":[{"kind":"request"}]}
+{"id":"en-77","text":"Don't forget to bring the consent forms.","lang":"en","pins":[{"kind":"request"}]}
+{"id":"en-78","text":"Do not forget to attach the inventory.","lang":"en","pins":[{"kind":"request"}]}
+{"id":"en-79","text":"Make sure to leave the folder in the shared drive.","lang":"en","pins":[{"kind":"request"}]}
+{"id":"en-80","text":"Make sure the notice fits on one page.","lang":"en","pins":[{"kind":"request"},{"kind":"number","numbers":[1]}]}
+{"id":"en-81","text":"Pls replace the scratched labels.","lang":"en","pins":[{"kind":"request"}]}
+{"id":"en-82","text":"Pls flag the mismatched file.","lang":"en","pins":[{"kind":"request"}]}
+{"id":"en-83","text":"Can someone mark the reserved seats?","lang":"en","pins":[{"kind":"request"}]}
+{"id":"en-84","text":"I need someone to check the parcel shelf.","lang":"en","pins":[{"kind":"request"}]}
+{"id":"en-85","text":"Please don't send the mock-up outside the workshop.","lang":"en","pins":[{"kind":"request","negated":true}]}
+{"id":"en-86","text":"Do not relabel the switch yet.","lang":"en","pins":[{"kind":"request","negated":true}]}
+{"id":"en-87","text":"Hold off on publishing the cards until the editor approves.","lang":"en","pins":[{"kind":"request"},{"kind":"condition"}]}
+{"id":"en-88","text":"Please hold off on ordering the signs until the quote comes back.","lang":"en","pins":[{"kind":"request"},{"kind":"condition"}]}
+{"id":"en-89","text":"Wait, no, the screening is on Wednesday, not Thursday.","lang":"en","pins":[{"kind":"correction","due":"2026-11-25","previous":"Thursday"}]}
+{"id":"en-90","text":"Sorry, I meant Tuesday, not Thursday.","lang":"en","pins":[{"kind":"correction","due":"2026-11-24","previous":"Thursday"}]}
+{"id":"en-91","text":"Sorry, I meant twelve binders, not fifteen.","lang":"en","pins":[{"kind":"correction","numbers":[12],"previous":"fifteen"}]}
+{"id":"en-92","text":"Let me rephrase, the visit is on Sunday, not Monday.","lang":"en","pins":[{"kind":"correction","due":"2026-11-22","previous":"Monday"}]}
+{"id":"en-93","text":"The walkthrough is on Friday, make it Thursday instead.","lang":"en","pins":[{"kind":"correction","due":"2026-11-26","previous":"Friday"}]}
+{"id":"en-94","text":"The check-in is on Monday, make it Wednesday instead.","lang":"en","pins":[{"kind":"correction","due":"2026-11-25","previous":"Monday"}]}
+{"id":"en-95","text":"The review is Tuesday, not Wednesday.","lang":"en","pins":[{"kind":"correction","due":"2026-11-24","previous":"Wednesday"}]}
+{"id":"en-96","text":"Not Wednesday, Friday.","lang":"en","pins":[{"kind":"correction","due":"2026-11-27","previous":"Wednesday"}]}
+{"id":"en-97","text":"I mean, the colors are fine.","lang":"en","pins":[]}
+{"id":"en-98","text":"Assuming the labels fit, we can pack the boxes.","lang":"en","pins":[{"kind":"condition"}]}
+{"id":"en-99","text":"We can keep the room as long as the night shift agrees.","lang":"en","pins":[{"kind":"condition"}]}
+{"id":"en-100","text":"As long as the gate is open, staff can use the rear entrance.","lang":"en","pins":[{"kind":"condition"}]}
+{"id":"en-101","text":"We can start unless the supplier objects.","lang":"en","pins":[{"kind":"condition"}]}
+{"id":"en-102","text":"Provided that the cleanup passes inspection, we can reopen.","lang":"en","pins":[{"kind":"condition"}]}
+{"id":"en-103","text":"Provided the renter confirms, the hall can stay open.","lang":"en","pins":[{"kind":"condition"}]}
+{"id":"en-104","text":"Once the ushers arrive, we can open the doors.","lang":"en","pins":[{"kind":"condition"}]}
+{"id":"en-105","text":"We will archive the clips once the captions are approved.","lang":"en","pins":[{"kind":"condition"}]}
+{"id":"en-106","text":"If you ask me, the new sign looks better.","lang":"en","pins":[]}
+{"id":"en-107","text":"If you want my opinion, the old template was clearer.","lang":"en","pins":[]}
+{"id":"en-108","text":"Professor Ellis took the project notes.","lang":"en","pins":[{"kind":"name","who":"Professor Ellis"}]}
+{"id":"en-109","text":"Prof. Quinn Patel will host the workshop.","lang":"en","pins":[{"kind":"name","who":"Prof. Quinn Patel"}]}
+{"id":"en-110","text":"Dr. Leena Morse sent the supply list.","lang":"en","pins":[{"kind":"name","who":"Dr. Leena Morse"}]}
+{"id":"en-111","text":"Mr. Julian Reed opened the equipment room.","lang":"en","pins":[{"kind":"name","who":"Mr. Julian Reed"}]}
+{"id":"en-112","text":"The battery lasts one and a half hours.","lang":"en","pins":[{"kind":"number","numbers":[1.5]}]}
+{"id":"en-113","text":"The backup transfer took two and a half minutes.","lang":"en","pins":[{"kind":"number","numbers":[2.5]}]}
+{"id":"en-114","text":"The test contact is 202-555-0138.","lang":"en","pins":[]}
+{"id":"en-115","text":"The mock hotline is (202) 555-0141.","lang":"en","pins":[]}
+{"id":"en-116","text":"Run AX-794 appears on the board.","lang":"en","pins":[]}
+{"id":"en-117","text":"The order ID is 7412.","lang":"en","pins":[]}
+{"id":"en-118","text":"Version 3.8.1 can read this file.","lang":"en","pins":[]}
+{"id":"en-119","text":"We moved to version seven yesterday.","lang":"en","pins":[]}
+{"id":"en-120","text":"The 2028 forecast is on the board.","lang":"en","pins":[]}
+{"id":"en-121","text":"The plan was approved in 2024.","lang":"en","pins":[]}
+{"id":"en-122","text":"No, okay.","lang":"en","pins":[]}
+{"id":"en-123","text":"Mm-hm, got it.","lang":"en","pins":[]}
+{"id":"en-124","text":"um mika can you circulate the floor plan by friday","lang":"en","pins":[{"kind":"request"},{"kind":"deadline","due":"2026-11-27"},{"kind":"name","who":"mika"},{"kind":"question_to_me"}]}
+{"id":"en-125","text":"uh rin would you mind checking the printer queue","lang":"en","pins":[{"kind":"request"},{"kind":"name","who":"rin"}]}
+{"id":"en-126","text":"yeah right","lang":"en","pins":[]}
+{"id":"en-127","text":"wait no the demo is on tuesday not monday","lang":"en","pins":[{"kind":"correction","due":"2026-11-24","previous":"monday"}]}
+{"id":"en-128","text":"um assuming the samples arrive we can open the boxes","lang":"en","pins":[{"kind":"condition"}]}
+{"id":"en-129","text":"uh the rush fee is about one and a half dollars","lang":"en","pins":[{"kind":"number","numbers":[1.5]}]}
+{"id":"en-130","text":"um prof lena gray sent the handout","lang":"en","pins":[{"kind":"name","who":"prof lena gray"}]}
+{"id":"en-131","text":"um please do not close the help desk yet","lang":"en","pins":[{"kind":"request","negated":true}]}
+{"id":"en-132","text":"uh i mean the usual report sounds fine","lang":"en","pins":[]}
+{"id":"en-133","text":"uh can someone pick up the passes before lunch","lang":"en","pins":[{"kind":"request"},{"kind":"deadline"}]}
+{"id":"en-134","text":"um no later than wed for the reimbursement forms","lang":"en","pins":[{"kind":"deadline","due":"2026-11-25"}]}
+{"id":"en-135","text":"well mika any questions about the mockup","lang":"en","pins":[{"kind":"name","who":"mika"},{"kind":"question_to_me"}]}
+{"id":"en-136","text":"uh the approval note is due eod sat","lang":"en","pins":[{"kind":"deadline","due":"2026-11-21"}]}
+{"id":"en-137","text":"uh version three point one opens the older exports","lang":"en","pins":[]}
+{"id":"en-138","text":"let me rephrase the badge count is fifty not forty","lang":"en","pins":[{"kind":"correction","numbers":[50],"previous":"forty"}]}
+{"id":"en-139","text":"not friday thursday","lang":"en","pins":[{"kind":"correction","due":"2026-11-26","previous":"friday"}]}
+{"id":"en-140","text":"yeah okay no","lang":"en","pins":[]}
+{"id":"en-141","text":"The training room is 7C.","lang":"en","pins":[]}
+{"id":"en-142","text":"The collection point is B2.","lang":"en","pins":[]}
+{"id":"en-143","text":"We discussed Q3 performance.","lang":"en","pins":[]}
+{"id":"en-144","text":"The control tablet runs v2.","lang":"en","pins":[]}
+{"id":"en-145","text":"Meet me beside the 3F sign.","lang":"en","pins":[]}
+{"id":"en-146","text":"The archive cabinet reads 12M.","lang":"en","pins":[]}
+{"id":"en-147","text":"The regional budget is $3B.","lang":"en","pins":[{"kind":"number","numbers":[3000000000]}]}
+{"id":"en-148","text":"The expenditure exceeded £2M.","lang":"en","pins":[{"kind":"number","numbers":[2000000]}]}
+{"id":"en-149","text":"The project needs 6M dollars.","lang":"en","pins":[{"kind":"number","numbers":[6000000]}]}
+{"id":"en-150","text":"The forecast lists 8k euros.","lang":"en","pins":[{"kind":"number","numbers":[8000]}]}
+{"id":"en-151","text":"The community has 25k users.","lang":"en","pins":[{"kind":"number","numbers":[25000]}]}
+{"id":"en-152","text":"The network already hosts 70k devices.","lang":"en","pins":[{"kind":"number","numbers":[70000]}]}
+{"id":"en-153","text":"Use room 12, gate 6, floor 3, page 4 and slide 8.","lang":"en","pins":[]}
+{"id":"en-154","text":"The note mentions room 32, gate 9, floor 2, page 17 and slide 5.","lang":"en","pins":[]}
+{"id":"en-155","text":"Ticket 57 points to version four and extension 2183.","lang":"en","pins":[]}
+{"id":"en-156","text":"Ticket 82 mentions version seven and extension 4241.","lang":"en","pins":[]}
+{"id":"en-157","text":"The badge ID is 3588, and the transfer number ends in 6973.","lang":"en","pins":[]}
+{"id":"en-158","text":"The badge is 7413, the order number is 82 and the request ID ends in 6314.","lang":"en","pins":[]}
+{"id":"en-159","text":"The handoff refers to #458.","lang":"en","pins":[]}
+{"id":"en-160","text":"The alert points to #862.","lang":"en","pins":[]}
+{"id":"en-161","text":"The reset ends in five minutes.","lang":"en","pins":[{"kind":"number","numbers":[5]}]}
+{"id":"en-162","text":"The workshop ends in 17 seconds.","lang":"en","pins":[{"kind":"number","numbers":[17]}]}
+{"id":"en-163","text":"The run includes sixty boxes, sorry, seventy boxes.","lang":"en","pins":[{"kind":"correction","numbers":[70],"previous":"sixty"}]}
+{"id":"en-164","text":"The draft lists 24 seats, sorry, 26 seats.","lang":"en","pins":[{"kind":"correction","numbers":[26],"previous":"24"}]}
+{"id":"en-165","text":"Dr. Patel, sorry, Dr. Gray will review the brief.","lang":"en","pins":[{"kind":"name","who":"Dr. Gray"},{"kind":"correction","who":"Dr. Gray","previous":"Dr. Patel"}]}
+{"id":"en-166","text":"Avery, sorry, Rin will open the room.","lang":"en","pins":[{"kind":"name","who":"Rin"},{"kind":"correction","who":"Rin","previous":"Avery"}]}
+{"id":"en-167","text":"The display reads H7, scratch that, H8.","lang":"en","pins":[{"kind":"correction","what":"H8","previous":"H7"}]}
+{"id":"en-168","text":"The pickup is next Wednesday, scratch that, next Thursday.","lang":"en","pins":[{"kind":"correction","due":"2026-11-26","previous":"next Wednesday"}]}
+{"id":"en-169","text":"The test took twelve seconds, I mean fourteen.","lang":"en","pins":[{"kind":"correction","numbers":[14],"previous":"twelve"}]}
+{"id":"en-170","text":"We meet Monday, I mean Tuesday.","lang":"en","pins":[{"kind":"correction","due":"2026-11-24","previous":"Monday"}]}
+{"id":"en-171","text":"it's not eighty it's ninety","lang":"en","pins":[{"kind":"correction","numbers":[90],"previous":"eighty"}]}
+{"id":"en-172","text":"it is not C5 it is D5","lang":"en","pins":[{"kind":"correction","what":"D5","previous":"C5"}]}
+{"id":"en-173","text":"I'd appreciate it if anyone could gather the badges.","lang":"en","pins":[{"kind":"request"}]}
+{"id":"en-174","text":"I would appreciate it if they could organize the shelf.","lang":"en","pins":[{"kind":"request"}]}
+{"id":"en-175","text":"Remember to lock the loading dock.","lang":"en","pins":[{"kind":"request"}]}
+{"id":"en-176","text":"uh remember to send the arrival notes","lang":"en","pins":[{"kind":"request"}]}
+{"id":"en-177","text":"I'd like you to label the paint samples.","lang":"en","pins":[{"kind":"request"}]}
+{"id":"en-178","text":"I would like you to confirm the permit.","lang":"en","pins":[{"kind":"request"}]}
+{"id":"en-179","text":"Do you mind opening the gate?","lang":"en","pins":[{"kind":"request"}]}
+{"id":"en-180","text":"do you mind checking the roster","lang":"en","pins":[{"kind":"request"}]}
+{"id":"en-181","text":"Nobody approves edits after checkout.","lang":"en","pins":[{"kind":"condition","negated":true}]}
+{"id":"en-182","text":"Nobody may post while the poll is open.","lang":"en","pins":[{"kind":"condition","negated":true}]}
+{"id":"en-183","text":"No one enters the studio before registration.","lang":"en","pins":[{"kind":"condition","negated":true}]}
+{"id":"en-184","text":"no one can close the log during the import","lang":"en","pins":[{"kind":"condition","negated":true}]}
+{"id":"en-185","text":"None of us carries keys outside the building.","lang":"en","pins":[{"kind":"condition","negated":true}]}
+{"id":"en-186","text":"None of us intends to alter the register.","lang":"en","pins":[{"kind":"condition","negated":true}]}
+{"id":"en-187","text":"The desk never releases an unsigned receipt.","lang":"en","pins":[{"kind":"condition","negated":true}]}
+{"id":"en-188","text":"We never install an unreviewed plugin.","lang":"en","pins":[{"kind":"condition","negated":true}]}
+{"id":"en-189","lang":"en","text":"The Q3 plan needs 22 copies and uses room 7F.","pins":[{"kind":"number","numbers":[22]}]}
+{"id":"en-190","lang":"en","text":"Slide 19 says the order contains 36 boxes.","pins":[{"kind":"number","numbers":[36]}]}
+{"id":"en-191","lang":"en","text":"The site has 40k users, sorry, 55k users.","pins":[{"kind":"correction","numbers":[55000],"previous":"40k"}]}
+{"id":"en-192","lang":"en","text":"The grant is $2M, scratch that, $3M.","pins":[{"kind":"correction","numbers":[3000000],"previous":"$2M"}]}
+{"id":"en-193","text":"The fabrication budget is ¥7B.","lang":"en","pins":[{"kind":"number","numbers":[7000000000]}]}
+{"id":"en-194","text":"The distribution allowance is ₹5M.","lang":"en","pins":[{"kind":"number","numbers":[5000000]}]}
+{"id":"en-195","text":"The shipping cradle holds 8kg.","lang":"en","pins":[{"kind":"number","numbers":[8]}]}
+{"id":"en-196","text":"The archive backup uses 4GB.","lang":"en","pins":[{"kind":"number","numbers":[4]}]}
+{"id":"en-197","text":"The fixture slot is 8KG2.","lang":"en","pins":[]}
+{"id":"en-198","text":"The workstation sticker is 4GB9.","lang":"en","pins":[]}
+{"id":"en-199","text":"The flyer says 8KG2, sorry, 8KG4.","lang":"en","pins":[{"kind":"correction","what":"8KG4","previous":"8KG2"}]}
+{"id":"en-200","text":"It is not 4GB9 it is 4GB7","lang":"en","pins":[{"kind":"correction","what":"4GB7","previous":"4GB9"}]}
+{"id":"en-201","text":"The duplication factor reached 4x.","lang":"en","pins":[{"kind":"number","numbers":[4]}]}
+{"id":"en-202","text":"The rehearsal ended at room 3x.","lang":"en","pins":[]}
+{"id":"en-203","text":"Avery, upload the consent forms.","lang":"en","pins":[{"kind":"name","who":"Avery"},{"kind":"request","what":"upload the consent forms"}]}
+{"id":"en-204","text":"uh rin pull the shipping manifest","lang":"en","pins":[{"kind":"name","who":"rin"},{"kind":"request","what":"pull the shipping manifest"}]}
+{"id":"en-205","text":"The queue holds four crates. Sorry, six crates.","lang":"en","pins":[{"kind":"correction","numbers":[6],"previous":"four"}]}
+{"id":"en-206","text":"The bid was one thousand seven hundred dollars. Sorry, one thousand six hundred dollars.","lang":"en","pins":[{"kind":"correction","numbers":[1600],"previous":"one thousand seven hundred"}]}
+{"id":"en-207","text":"The monitor's asset tag is X14. Sorry, X17.","lang":"en","pins":[{"kind":"correction","what":"X17","previous":"X14"}]}
+{"id":"en-208","text":"Use booth B16. Sorry, B18.","lang":"en","pins":[{"kind":"correction","what":"B18","previous":"B16"}]}
+{"id":"en-209","text":"Avery, can you check the toll schedule on Monday? Actually, make that Tuesday.","lang":"en","pins":[{"kind":"name","who":"Avery"},{"kind":"request","what":"check the toll schedule"},{"kind":"correction","due":"2026-11-24","previous":"Monday"}]}
+{"id":"en-210","text":"Mika, could you bring the invitation on Wednesday? Actually, make that Friday.","lang":"en","pins":[{"kind":"name","who":"Mika"},{"kind":"request","what":"bring the invitation"},{"kind":"question_to_me"},{"kind":"correction","due":"2026-11-27","previous":"Wednesday"}]}
+{"id":"en-211","text":"Please leave the package at reception until the courier arrives.","lang":"en","pins":[{"kind":"request","what":"leave the package at reception until the courier arrives"},{"kind":"condition","condition":"until the courier arrives"}]}
+{"id":"en-212","text":"Do not open the freezer until we return.","lang":"en","pins":[{"kind":"request","negated":true},{"kind":"condition","condition":"until we return"}]}
+{"id":"en-213","text":"Avery, schedule the rehearsal for Monday at five.","lang":"en","pins":[{"kind":"name","who":"Avery"},{"kind":"request"}]}
+{"id":"en-214","text":"Please meet Finance at 3 pm.","lang":"en","pins":[{"kind":"request"}]}
+{"id":"en-215","text":"The rehearsal on Wednesday at three in the afternoon needs 12 chairs.","lang":"en","pins":[{"kind":"number","numbers":[12]}]}
+{"id":"en-216","text":"Avery, the kit contains sixteen brackets, not twelve.","lang":"en","pins":[{"kind":"name","who":"Avery"},{"kind":"correction","numbers":[16],"previous":"twelve"}]}
+{"id":"en-217","text":"Mika, the rehearsal uses four lights, not three.","lang":"en","pins":[{"kind":"name","who":"Mika"},{"kind":"correction","numbers":[4],"previous":"three"}]}
+{"id":"en-218","text":"The ferry boards at nine near the pier.","lang":"en","pins":[]}
+{"id":"en-219","text":"The bell rings at four and then repeats.","lang":"en","pins":[]}
+{"id":"en-220","text":"The gate opens at 8 p.m. with room for 15 visitors.","lang":"en","pins":[{"kind":"number","numbers":[15],"clock":"20:00"}]}
+{"id":"en-221","text":"Meet us at 06:45, please.","lang":"en","pins":[{"kind":"request","clock":"06:45"}]}
+{"id":"en-222","text":"The librarian gets here around eight forty.","lang":"en","pins":[]}
+{"id":"en-223","text":"The aerobics class starts ten twenty-five tomorrow.","lang":"en","pins":[]}
+{"id":"en-224","text":"The ferry departs at nine. Sorry, eight forty-five.","lang":"en","pins":[{"kind":"correction","clock":"08:45","previous":"nine"}]}
+{"id":"en-225","text":"The kiosk opens at eight fifteen. Actually, nine thirty is better.","lang":"en","pins":[{"kind":"correction","clock":"09:30","previous":"eight fifteen"}]}
+{"id":"en-226","text":"Rin, message the gardeners by Wednesday.","lang":"en","pins":[{"kind":"name","who":"Rin"},{"kind":"request","what":"message the gardeners"},{"kind":"deadline","due":"2026-11-25"}]}
+{"id":"en-227","text":"Avery email the lunch choices by Monday","lang":"en","pins":[{"kind":"name","who":"Avery"},{"kind":"request","what":"email the lunch choices"},{"kind":"deadline","due":"2026-11-23"}]}
+{"id":"en-228","text":"The committee capped attendance at eight.","lang":"en","pins":[{"kind":"number","numbers":[8]}]}
+{"id":"en-229","text":"The caterer charged five thirty dollars for the boxes.","lang":"en","pins":[{"kind":"number","numbers":[5,30]}]}

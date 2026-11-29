@@ -1,0 +1,30 @@
+.twin { flex: 1; width: 100%; max-width: 56rem; margin-inline: auto; }
+.twin-head { padding: var(--space-6) var(--gutter) var(--space-4); border-bottom: 2px solid var(--ink); display: grid; gap: 0.3rem; }
+.twin-head p { font-size: var(--t-meta); color: var(--quiet); max-width: 42rem; }
+.twin-section { padding: var(--space-5) var(--gutter); border-bottom: 1px solid var(--rule); display: grid; gap: var(--space-3); }
+.twin-section h2 { font-size: var(--t-body); }
+.twin .statement { display: grid; justify-items: start; gap: 0.4rem; padding-block: 0.65rem; border-top: 1px solid var(--rule); }
+.twin .statement:first-of-type { border-top: 0; }
+.twin .statement p { font-size: var(--t-pin); line-height: 1.38; max-width: 42rem; }
+.twin .statement small { font-size: var(--t-meta); color: var(--quiet); }
+.twin .statement[data-statement] > small:first-child { font-weight: 700; }
+.statement-actions { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.statement-actions .button { padding-inline: var(--space-3); font-size: var(--t-meta); }
+.statement-actions .button[aria-pressed='true'] { background: var(--ink); color: var(--paper); }
+.wordlists { display: grid; gap: var(--space-4); grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); }
+.wordlists h3 { font-size: var(--t-meta); padding-bottom: 0.3rem; border-bottom: 1px solid var(--rule); margin-bottom: 0.3rem; }
+.wordlists ul { list-style: none; margin: 0; padding: 0; }
+.twin-word { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 0.55rem; padding-block: var(--space-1); }
+.twin-word small { font-size: var(--t-label); color: var(--quiet); }
+.twin-word-edit { margin-inline-start: auto; }
+.twin-word-edit[open] { width: 100%; }
+.twin-word-edit > summary { font-size: var(--t-meta); text-decoration: underline; text-underline-offset: 0.2em; }
+.twin-word-state { width: fit-content; min-height: 44px; max-width: 100%; font-size: var(--t-meta); }
+.twin-controls { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); padding: var(--space-5) var(--gutter); }
+.twin-controls .check-row { padding: 0; min-height: 44px; }
+.twin-status { padding: 0 var(--gutter) var(--space-5); }
+.sheet .twin { --gutter: 0.35rem; }
+
+.profile-evidence { margin-block: var(--space-3); }
+.profile-evidence dt { font-weight: 700; }
+.profile-evidence dd { margin: 0 0 var(--space-3); color: var(--quiet); }

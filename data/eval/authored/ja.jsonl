@@ -1,0 +1,155 @@
+{"id":"ja-01","text":"鈴木さん APIの上限を確認してもらえますか","lang":"ja","pins":[{"kind":"request"},{"kind":"name"},{"kind":"question_to_me"}]}
+{"id":"ja-02","text":"見積もりの件 来週金曜までに田中さんお願いできますか","lang":"ja","pins":[{"kind":"request"},{"kind":"deadline","due":"2026-11-27"},{"kind":"name"}]}
+{"id":"ja-03","text":"明日までに資料を共有してください。","lang":"ja","pins":[{"kind":"request"},{"kind":"deadline","due":"2026-11-22"}]}
+{"id":"ja-04","text":"佐藤さんにはレビューをお願いしたいです。","lang":"ja","pins":[{"kind":"request"},{"kind":"name"}]}
+{"id":"ja-05","text":"ではよろしくお願いします。","lang":"ja","pins":[]}
+{"id":"ja-06","text":"デザイン案を見てもらえる","lang":"ja","pins":[{"kind":"request"}]}
+{"id":"ja-07","text":"会議室を予約しておいて。","lang":"ja","pins":[{"kind":"request"}]}
+{"id":"ja-08","text":"鈴木 この見出しはどう思いますか","lang":"ja","pins":[{"kind":"name"},{"kind":"question_to_me"}]}
+{"id":"ja-09","text":"どう思いますか。","lang":"ja","pins":[{"kind":"question_to_me"}]}
+{"id":"ja-10","text":"田中さん この配色はどう思いますか","lang":"ja","pins":[{"kind":"name"}]}
+{"id":"ja-11","text":"山本部長が司会をします。","lang":"ja","pins":[{"kind":"name"}]}
+{"id":"ja-12","text":"渡辺が議事録を作ります。","lang":"ja","pins":[]}
+{"id":"ja-13","text":"提出の締め切りは月末です。","lang":"ja","pins":[{"kind":"deadline","due":"2026-11-30"}]}
+{"id":"ja-14","text":"昨日までの経緯を共有します。","lang":"ja","pins":[]}
+{"id":"ja-15","text":"明日は晴れるそうです。","lang":"ja","pins":[]}
+{"id":"ja-16","text":"公開は十二月四日までに","lang":"ja","pins":[{"kind":"deadline","due":"2026-12-04"}]}
+{"id":"ja-17","text":"本日中に申請してください。","lang":"ja","pins":[{"kind":"request"},{"kind":"deadline","due":"2026-11-21"}]}
+{"id":"ja-18","text":"来週木曜の発表を楽しみにしています。","lang":"ja","pins":[]}
+{"id":"ja-19","text":"予算の上限は四百万円です。","lang":"ja","pins":[{"kind":"number","numbers":[4000000]}]}
+{"id":"ja-20","text":"進捗は三割です。","lang":"ja","pins":[{"kind":"number","numbers":[0.3]}]}
+{"id":"ja-21","text":"費用が２．５倍になりました。","lang":"ja","pins":[{"kind":"number","numbers":[2.5]}]}
+{"id":"ja-22","text":"参加率は７５％です。","lang":"ja","pins":[{"kind":"number","numbers":[0.75]}]}
+{"id":"ja-23","text":"申請は１２件でした。","lang":"ja","pins":[{"kind":"number","numbers":[12]}]}
+{"id":"ja-24","text":"二億三千万円の契約です。","lang":"ja","pins":[{"kind":"number","numbers":[230000000]}]}
+{"id":"ja-25","text":"部屋は十二人から十五人まで入れます。","lang":"ja","pins":[{"kind":"number","numbers":[12,15]}]}
+{"id":"ja-26","text":"試験室はマイナス３度です。","lang":"ja","pins":[{"kind":"number","numbers":[-3]}]}
+{"id":"ja-27","text":"一緒にいきます。","lang":"ja","pins":[]}
+{"id":"ja-28","text":"一方で会議は続きます。","lang":"ja","pins":[]}
+{"id":"ja-29","text":"法務が承認した場合だけ契約します。","lang":"ja","pins":[{"kind":"condition"}]}
+{"id":"ja-30","text":"承認がなければ公開しません。","lang":"ja","pins":[{"kind":"condition","negated":true}]}
+{"id":"ja-31","text":"ファイルを外部へ送らない","lang":"ja","pins":[{"kind":"condition","negated":true}]}
+{"id":"ja-32","text":"確認できた場合は発送します。","lang":"ja","pins":[{"kind":"condition"}]}
+{"id":"ja-33","text":"会議だけ参加できます。","lang":"ja","pins":[{"kind":"condition"}]}
+{"id":"ja-34","text":"資料はまだ配布していません。","lang":"ja","pins":[{"kind":"condition","negated":true}]}
+{"id":"ja-35","text":"まだ見ていない資料を共有してください。","lang":"ja","pins":[{"kind":"condition","negated":true},{"kind":"request"}]}
+{"id":"ja-36","text":"あ やっぱり来週木曜で","lang":"ja","pins":[{"kind":"correction","due":"2026-11-26"}]}
+{"id":"ja-37","text":"訂正します 申請は十八件です。","lang":"ja","pins":[{"kind":"correction","numbers":[18]}]}
+{"id":"ja-38","text":"札幌じゃなくて仙台です。","lang":"ja","pins":[{"kind":"correction"}]}
+{"id":"ja-39","text":"いや 会議室は別の部屋です。","lang":"ja","pins":[]}
+{"id":"ja-40","text":"やっぱりこの方が読みやすいですね。","lang":"ja","pins":[]}
+{"id":"ja-41","text":"資料を訂正しました。","lang":"ja","pins":[]}
+{"id":"ja-42","text":"今日は会議がありました。","lang":"ja","pins":[]}
+{"id":"ja-43","text":"田中さん 承認された場合は資料を四部送ってください","lang":"ja","pins":[{"kind":"name"},{"kind":"condition"},{"kind":"request"},{"kind":"number","numbers":[4]}]}
+{"id":"ja-44","text":"鈴木さん 会議室は空いていますか","lang":"ja","pins":[{"kind":"name"},{"kind":"question_to_me"}]}
+{"id":"ja-45","text":"田中さんは明日休みです。","lang":"ja","pins":[{"kind":"name"}]}
+{"id":"ja-46","text":"佐藤から見積もりが来ました。","lang":"ja","pins":[{"kind":"name"}]}
+{"id":"ja-47","text":"第2章を読みました。","lang":"ja","pins":[]}
+{"id":"ja-48","text":"会議は先週の金曜日でした。","lang":"ja","pins":[]}
+{"id":"ja-49","text":"表に締め切りという見出しがあります。","lang":"ja","pins":[]}
+{"id":"ja-50","text":"登録が済んだ場合だけ二人まで参加できます。","lang":"ja","pins":[{"kind":"condition"},{"kind":"number","numbers":[2]}]}
+{"id":"ja-51","text":"今週中に受付の場所を決めてください。","lang":"ja","pins":[{"kind":"request"},{"kind":"deadline","due":"2026-11-22","dueText":"今週中"}]}
+{"id":"ja-52","text":"運搬車の予約は今週中です。","lang":"ja","pins":[{"kind":"deadline","due":"2026-11-22"}]}
+{"id":"ja-53","text":"今月中に発送の手続きを済ませてください。","lang":"ja","pins":[{"kind":"request"},{"kind":"deadline","due":"2026-11-30"}]}
+{"id":"ja-54","text":"支払書類の提出期限は今月中です。","lang":"ja","pins":[{"kind":"deadline","due":"2026-11-30"}]}
+{"id":"ja-55","text":"試作品は来週中に届けてください。","lang":"ja","pins":[{"kind":"request"},{"kind":"deadline","due":"2026-11-29"}]}
+{"id":"ja-56","text":"設営の人員を来週中に決めます。","lang":"ja","pins":[{"kind":"deadline","due":"2026-11-29"}]}
+{"id":"ja-57","text":"年内に会場の鍵を返してください。","lang":"ja","pins":[{"kind":"request"},{"kind":"deadline","due":"2026-12-31"}]}
+{"id":"ja-58","text":"写真の使用許可は年内に確認します。","lang":"ja","pins":[{"kind":"deadline","due":"2026-12-31"}]}
+{"id":"ja-59","text":"本日中に仮の案内を掲示してください。","lang":"ja","pins":[{"kind":"request"},{"kind":"deadline","due":"2026-11-21"}]}
+{"id":"ja-60","text":"予備機は本日中の返却をお願いします。","lang":"ja","pins":[{"kind":"request"},{"kind":"deadline","due":"2026-11-21"}]}
+{"id":"ja-61","text":"午前中に印刷を済ませてください。","lang":"ja","pins":[{"kind":"request"},{"kind":"deadline","due":"2026-11-21"}]}
+{"id":"ja-62","text":"検査票の書き直しは午前中までに。","lang":"ja","pins":[{"kind":"deadline","due":"2026-11-21"}]}
+{"id":"ja-63","text":"週明けに作業の報告をお願いします。","lang":"ja","pins":[{"kind":"request"},{"kind":"deadline","due":"2026-11-23","dueText":"週明け"}]}
+{"id":"ja-64","text":"機材の回収期限は週明けです。","lang":"ja","pins":[{"kind":"deadline","due":"2026-11-23"}]}
+{"id":"ja-65","text":"経費の精算期限は月末です。","lang":"ja","pins":[{"kind":"deadline","due":"2026-11-30"}]}
+{"id":"ja-66","text":"工具の確認は月末までにお願いします。","lang":"ja","pins":[{"kind":"request"},{"kind":"deadline","due":"2026-11-30"}]}
+{"id":"ja-67","text":"二十四日までに校正を終えてください。","lang":"ja","pins":[{"kind":"request"},{"kind":"deadline","due":"2026-11-24"}]}
+{"id":"ja-68","text":"ロッカーの返却期限は九日です。","lang":"ja","pins":[{"kind":"deadline","due":"2026-12-09"}]}
+{"id":"ja-69","text":"担当から連絡が来たら会場を開けます。","lang":"ja","pins":[{"kind":"condition"}]}
+{"id":"ja-70","text":"雨が止んだら外の機材を片付けます。","lang":"ja","pins":[{"kind":"condition"}]}
+{"id":"ja-71","text":"校了次第、印刷に入ります。","lang":"ja","pins":[{"kind":"condition"}]}
+{"id":"ja-72","text":"修理業者の返事次第で午後の受付を決めます。","lang":"ja","pins":[{"kind":"condition"}]}
+{"id":"ja-73","text":"外が明るければ通路を開けます。","lang":"ja","pins":[{"kind":"condition"}]}
+{"id":"ja-74","text":"責任者に連絡が取れれば発注します。","lang":"ja","pins":[{"kind":"condition"}]}
+{"id":"ja-75","text":"警報が出た場合は搬入を中止します。","lang":"ja","pins":[{"kind":"condition"}]}
+{"id":"ja-76","text":"紙が切れた場合は別の機械を使います。","lang":"ja","pins":[{"kind":"condition"}]}
+{"id":"ja-77","text":"業者から申し出がない限り予定を維持します。","lang":"ja","pins":[{"kind":"condition"}]}
+{"id":"ja-78","text":"風が強くならない限り外で組み立てます。","lang":"ja","pins":[{"kind":"condition"}]}
+{"id":"ja-79","text":"すみませんが控えを受け取っていただけますか。","lang":"ja","pins":[{"kind":"request"}]}
+{"id":"ja-80","text":"すみませんが椅子を端に動かしてください。","lang":"ja","pins":[{"kind":"request"}]}
+{"id":"ja-81","text":"こちらの見本を見ていただけませんか。","lang":"ja","pins":[{"kind":"request"}]}
+{"id":"ja-82","text":"窓を閉めていただけませんか。","lang":"ja","pins":[{"kind":"request"}]}
+{"id":"ja-83","text":"午後の枠を確保してもらえませんか。","lang":"ja","pins":[{"kind":"request"}]}
+{"id":"ja-84","text":"音量を少し下げてもらえませんか。","lang":"ja","pins":[{"kind":"request"}]}
+{"id":"ja-85","text":"差し支えなければ資料を先に送ってもらえますか。","lang":"ja","pins":[{"kind":"request"}]}
+{"id":"ja-86","text":"よろしければこの封筒を回収してもらえますか。","lang":"ja","pins":[{"kind":"request"}]}
+{"id":"ja-87","text":"撤収まで入口を閉めないでください。","lang":"ja","pins":[{"kind":"request","negated":true}]}
+{"id":"ja-88","text":"名前を書いた紙は机に残さないでください。","lang":"ja","pins":[{"kind":"request","negated":true}]}
+{"id":"ja-89","text":"正しくは搬入が木曜です。","lang":"ja","pins":[{"kind":"correction","due":"2026-11-26"}]}
+{"id":"ja-90","text":"正しくは予備の椅子が八脚です。","lang":"ja","pins":[{"kind":"correction","numbers":[8]}]}
+{"id":"ja-91","text":"搬入は金曜じゃなくて水曜です。","lang":"ja","pins":[{"kind":"correction","due":"2026-11-25","previous":"金曜"}]}
+{"id":"ja-92","text":"点検日は月曜ではなく木曜にします。","lang":"ja","pins":[{"kind":"correction","due":"2026-11-26","previous":"月曜"}]}
+{"id":"ja-93","text":"訂正します、移動は明日です。","lang":"ja","pins":[{"kind":"correction","due":"2026-11-22"}]}
+{"id":"ja-94","text":"訂正します、ノートは十二冊です。","lang":"ja","pins":[{"kind":"correction","numbers":[12]}]}
+{"id":"ja-95","text":"間違えました、納品は水曜じゃなくて金曜です。","lang":"ja","pins":[{"kind":"correction","due":"2026-11-27","previous":"水曜"}]}
+{"id":"ja-96","text":"間違えました、配布は金曜ではなく火曜です。","lang":"ja","pins":[{"kind":"correction","due":"2026-11-24","previous":"金曜"}]}
+{"id":"ja-97","text":"いや、このままで大丈夫です。","lang":"ja","pins":[]}
+{"id":"ja-98","text":"いや、どちらでも問題ないです。","lang":"ja","pins":[]}
+{"id":"ja-99","text":"出席表を先に取っといてくれる？","lang":"ja","pins":[{"kind":"request"}]}
+{"id":"ja-100","text":"この箱を先に運んどいてくれる？","lang":"ja","pins":[{"kind":"request"}]}
+{"id":"ja-101","text":"北川先生が設計図を持ってきます。","lang":"ja","pins":[{"kind":"name","who":"北川先生"}]}
+{"id":"ja-102","text":"黒田教授から写真が届きました。","lang":"ja","pins":[{"kind":"name","who":"黒田教授"}]}
+{"id":"ja-103","text":"中野主任が空調を見ます。","lang":"ja","pins":[{"kind":"name","who":"中野主任"}]}
+{"id":"ja-104","text":"井上係長から連絡が来ます。","lang":"ja","pins":[{"kind":"name","who":"井上係長"}]}
+{"id":"ja-105","text":"第二作業室は三階にあります。","lang":"ja","pins":[]}
+{"id":"ja-106","text":"書類の管理番号は六〇一四です。","lang":"ja","pins":[]}
+{"id":"ja-107","text":"はい、わかりました。","lang":"ja","pins":[]}
+{"id":"ja-108","text":"うん、そうですね。","lang":"ja","pins":[]}
+{"id":"ja-109","text":"えーと 鈴木さん 木曜までに配置図を確認してもらえますか","lang":"ja","pins":[{"kind":"request"},{"kind":"deadline","due":"2026-11-26"},{"kind":"name","who":"鈴木さん"},{"kind":"question_to_me"}]}
+{"id":"ja-110","text":"あの 井上先生が鍵を預かります","lang":"ja","pins":[{"kind":"name","who":"井上先生"}]}
+{"id":"ja-111","text":"えっとこの部屋の上限は三十名です","lang":"ja","pins":[{"kind":"number","numbers":[30]}]}
+{"id":"ja-112","text":"あの校了したら窓口を開けます","lang":"ja","pins":[{"kind":"condition"}]}
+{"id":"ja-113","text":"えーと版下は十三日までにお願いします","lang":"ja","pins":[{"kind":"request"},{"kind":"deadline","due":"2026-12-13"}]}
+{"id":"ja-114","text":"えっと搬入は火曜じゃなくて水曜です","lang":"ja","pins":[{"kind":"correction","due":"2026-11-25","previous":"火曜"}]}
+{"id":"ja-115","text":"うんそうですね","lang":"ja","pins":[]}
+{"id":"ja-116","text":"あのホワイトボードの紙を剥がさないでください","lang":"ja","pins":[{"kind":"request","negated":true}]}
+{"id":"ja-117","text":"あのこの紙も取っといてくれる","lang":"ja","pins":[{"kind":"request"}]}
+{"id":"ja-118","text":"ええと 週明けまでに報告を送ってください","lang":"ja","pins":[{"kind":"request"},{"kind":"deadline","due":"2026-11-23"}]}
+{"id":"ja-119","text":"鈴木 この案はどう思いますか","lang":"ja","pins":[{"kind":"name","who":"鈴木"},{"kind":"question_to_me"}]}
+{"id":"ja-120","text":"あの雨が降らない限り外で試します","lang":"ja","pins":[{"kind":"condition"}]}
+{"id":"ja-121","text":"えっと訂正しますケーブルは五本です","lang":"ja","pins":[{"kind":"correction","numbers":[5]}]}
+{"id":"ja-122","text":"いやえーとそれで大丈夫です","lang":"ja","pins":[]}
+{"id":"ja-123","text":"うんはい了解です","lang":"ja","pins":[]}
+{"id":"ja-124","text":"回収率は二割じゃなくて四割でした。","lang":"ja","pins":[{"kind":"correction","numbers":[0.4],"previous":"二割"}]}
+{"id":"ja-125","text":"控えの予算は十五万ではなく十八万です。","lang":"ja","pins":[{"kind":"correction","numbers":[180000],"previous":"十五万"}]}
+{"id":"ja-126","text":"貸出棚はC9です。","lang":"ja","pins":[]}
+{"id":"ja-127","text":"連絡票の保管列はＢ７です。","lang":"ja","pins":[]}
+{"id":"ja-128","text":"利用は40kユーザーに達しました。","lang":"ja","pins":[{"kind":"number","numbers":[40000]}]}
+{"id":"ja-129","text":"投資枠は$4Bです。","lang":"ja","pins":[{"kind":"number","numbers":[4000000000]}]}
+{"id":"ja-130","text":"入館証番号の下六桁は103459です。","lang":"ja","pins":[]}
+{"id":"ja-131","text":"文書IDの下三桁は875です。","lang":"ja","pins":[]}
+{"id":"ja-132","text":"バージョン2.14の差分は七件です。","lang":"ja","pins":[{"kind":"number","numbers":[7]}]}
+{"id":"ja-133","text":"手順は34ページにあります。","lang":"ja","pins":[]}
+{"id":"ja-134","text":"全30ページあります。","lang":"ja","pins":[{"kind":"number","numbers":[30]}]}
+{"id":"ja-135","text":"予備は18番の棚にあります。","lang":"ja","pins":[]}
+{"id":"ja-136","text":"倉庫は62号室です。","lang":"ja","pins":[]}
+{"id":"ja-137","text":"ページ42を開きます。","lang":"ja","pins":[]}
+{"id":"ja-138","text":"収納は5Eです、あ、違います、2Gです。","lang":"ja","pins":[{"kind":"correction","what":"2G","previous":"5E"}]}
+{"id":"ja-139","text":"会場の札は7Cですあ違います8Dです","lang":"ja","pins":[{"kind":"correction","what":"8D","previous":"7C"}]}
+{"id":"ja-140","text":"申請数は三十、失礼しました、二十六です。","lang":"ja","pins":[{"kind":"correction","numbers":[26],"previous":"三十"}]}
+{"id":"ja-141","text":"在庫は四十ですあ違います三十六です","lang":"ja","pins":[{"kind":"correction","numbers":[36],"previous":"四十"}]}
+{"id":"ja-142","text":"担当は上村さん、失礼、宮川さんです。","lang":"ja","pins":[{"kind":"correction","previous":"上村さん","who":"宮川さん"},{"kind":"name","who":"宮川さん"}]}
+{"id":"ja-143","text":"案内は岡本先生ですあ違います石井先生です","lang":"ja","pins":[{"kind":"correction","previous":"岡本先生","who":"石井先生"},{"kind":"name","who":"石井先生"}]}
+{"id":"ja-144","text":"搬入は木曜、失礼、金曜です。","lang":"ja","pins":[{"kind":"correction","due":"2026-11-27","previous":"木曜"}]}
+{"id":"ja-145","text":"面談は来週水曜ですあ違います来週月曜です","lang":"ja","pins":[{"kind":"correction","due":"2026-11-23","previous":"来週水曜"}]}
+{"id":"ja-146","text":"札は6Fです、失礼、武内先生です。","lang":"ja","pins":[{"kind":"name","who":"武内先生"}]}
+{"id":"ja-147","text":"日程は水曜です、あ、違います、鐘の音です。","lang":"ja","pins":[]}
+{"id":"ja-148","text":"会場図は水曜中に送ってください。","lang":"ja","pins":[{"kind":"deadline","due":"2026-11-25","dueText":"水曜中"},{"kind":"request"}]}
+{"id":"ja-149","text":"当番表は金曜日中にまとめます。","lang":"ja","pins":[{"kind":"deadline","due":"2026-11-27","dueText":"金曜日中"}]}
+{"id":"ja-150","text":"十五日中に見本を入稿してください。","lang":"ja","pins":[{"kind":"deadline","due":"2026-12-15","dueText":"十五日中"},{"kind":"request"}]}
+{"id":"ja-151","text":"十二月七日中にお知らせします。","lang":"ja","pins":[{"kind":"deadline","due":"2026-12-07","dueText":"十二月七日中"}]}
+{"id":"ja-152","text":"木曜の施工説明までに手順を見せてください。","lang":"ja","pins":[{"kind":"deadline","due":"2026-11-26","dueText":"木曜の施工説明"},{"kind":"request"}]}
+{"id":"ja-153","text":"金曜の QA 面談までに空き枠を確認してもらえますか。","lang":"ja","pins":[{"kind":"deadline","due":"2026-11-27","dueText":"金曜の QA 面談"},{"kind":"request"}]}
+{"id":"ja-154","text":"受付は午後七時半に始まります。","lang":"ja","pins":[]}
+{"id":"ja-155","text":"窓口は十六時十五分までに閉じます。","lang":"ja","pins":[{"kind":"deadline","clock":"16:15"}]}

@@ -1,0 +1,9 @@
+{
+  // Static assets only: no Worker script runs, so requests stay free and unlimited.
+  "name": "subtext-day1",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  }
+}

@@ -1,0 +1,533 @@
+{
+  "version": 1,
+  "lang": "en",
+  "note": "Fictional practice meeting. All people, companies and figures are invented. {name} is replaced with the user's name, or Sam. 'expect' lists pin kinds the rules must produce for the line (a subset: other kinds may appear); 'absent' lists kinds they must not produce. Conventions follow the evaluation corpora: a corrected value is carried by the correction pin, not by a separate number or deadline pin. 'terms' are dictionary terms in the line. The characters Avery, Rin and Vale are registered names during the practice. 'errors' gives, for each wrong option, the failure it points to (kept_old_value = Changes, other_figure = Figures, other_condition = Logic, other_item = Words); null marks the right answer.",
+  "characters": [
+    {
+      "id": "avery",
+      "name": "Avery",
+      "voice": 0,
+      "pitch": 1.0
+    },
+    {
+      "id": "rin",
+      "name": "Rin",
+      "voice": 1,
+      "pitch": 1.15
+    },
+    {
+      "id": "vale",
+      "name": "Ms. Vale",
+      "voice": 2,
+      "pitch": 0.9
+    }
+  ],
+  "rounds": [
+    {
+      "id": "r1",
+      "title": "Planning",
+      "rate": 1.0,
+      "help": false,
+      "lines": [
+        {
+          "id": "r1-1",
+          "speaker": "avery",
+          "text": "Okay, let's start. Rin, can you send the test report to Ms. Vale by Wednesday?",
+          "expect": [
+            "request",
+            "name",
+            "deadline"
+          ]
+        },
+        {
+          "id": "r1-2",
+          "speaker": "rin",
+          "text": "Sure. It's about forty pages, so maybe Thursday morning?",
+          "expect": [
+            "number"
+          ]
+        },
+        {
+          "id": "r1-3",
+          "speaker": "avery",
+          "text": "Wednesday, please. Legal needs it before the readout.",
+          "expect": [
+            "request"
+          ],
+          "terms": [
+            "Readout"
+          ]
+        },
+        {
+          "id": "r1-4",
+          "speaker": "vale",
+          "text": "The pilot budget is twelve thousand dollars, not fifteen.",
+          "expect": [
+            "correction"
+          ],
+          "terms": [
+            "Pilot"
+          ]
+        },
+        {
+          "id": "r1-5",
+          "speaker": "avery",
+          "text": "{name}, could you book the review room for Friday at two?",
+          "expect": [
+            "question_to_me",
+            "request"
+          ],
+          "addressed": true,
+          "replies": [
+            "Yes, I can.",
+            "Sorry, not on Friday."
+          ],
+          "absent": [
+            "number"
+          ]
+        },
+        {
+          "id": "r1-6",
+          "speaker": "rin",
+          "text": "We only ship if the load test passes.",
+          "expect": [
+            "condition"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "r1-q1",
+          "target": "r1-4",
+          "question": "What is the pilot budget?",
+          "options": [
+            "12,000 dollars",
+            "15,000 dollars",
+            "40,000 dollars"
+          ],
+          "answer": 0,
+          "accept": {
+            "numbers": [
+              12000
+            ]
+          },
+          "errors": [
+            null,
+            "kept_old_value",
+            "other_figure"
+          ]
+        },
+        {
+          "id": "r1-q2",
+          "target": "r1-1",
+          "question": "When is the test report due?",
+          "options": [
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "answer": 0,
+          "accept": {
+            "words": [
+              "wednesday"
+            ]
+          },
+          "errors": [
+            null,
+            "kept_old_value",
+            "other_figure"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "title": "New words",
+      "rate": 1.1,
+      "help": false,
+      "lines": [
+        {
+          "id": "r2-1",
+          "speaker": "vale",
+          "text": "Once we have sign-off, we freeze the baseline.",
+          "expect": [
+            "condition"
+          ],
+          "terms": [
+            "Sign-off",
+            "Baseline"
+          ]
+        },
+        {
+          "id": "r2-2",
+          "speaker": "avery",
+          "text": "Rin, add a burn-down chart to the sprint planning notes.",
+          "expect": [
+            "request",
+            "name"
+          ],
+          "terms": [
+            "Burn-down chart",
+            "Sprint planning"
+          ]
+        },
+        {
+          "id": "r2-3",
+          "speaker": "rin",
+          "text": "Latency dropped by twenty percent. Sorry, twenty-five percent.",
+          "expect": [
+            "correction"
+          ],
+          "terms": [
+            "Latency"
+          ]
+        },
+        {
+          "id": "r2-4",
+          "speaker": "avery",
+          "text": "Let's circle back on the vendor estimate at EOD Thursday.",
+          "expect": [
+            "deadline"
+          ],
+          "terms": [
+            "Circle back",
+            "Vendor",
+            "Estimate",
+            "EOD"
+          ]
+        },
+        {
+          "id": "r2-5",
+          "speaker": "vale",
+          "text": "{name}, what do you think about the API quota?",
+          "expect": [
+            "question_to_me"
+          ],
+          "terms": [
+            "API quota"
+          ],
+          "addressed": true,
+          "replies": [
+            "I think we need a higher quota.",
+            "I'm not sure yet."
+          ]
+        },
+        {
+          "id": "r2-6",
+          "speaker": "avery",
+          "text": "Unless the client objects, we go with option B.",
+          "expect": [
+            "condition"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "r2-q1",
+          "target": "r2-1",
+          "question": "What has to happen before the baseline is frozen?",
+          "options": [
+            "Sign-off",
+            "The load test",
+            "A client call"
+          ],
+          "answer": 0,
+          "accept": {
+            "words": [
+              "sign-off",
+              "sign off",
+              "signoff"
+            ]
+          },
+          "errors": [
+            null,
+            "other_condition",
+            "other_condition"
+          ]
+        },
+        {
+          "id": "r2-q2",
+          "target": "r2-3",
+          "question": "How much did latency drop?",
+          "options": [
+            "20 percent",
+            "25 percent",
+            "40 percent"
+          ],
+          "answer": 1,
+          "accept": {
+            "numbers": [
+              25,
+              0.25
+            ]
+          },
+          "errors": [
+            "kept_old_value",
+            null,
+            "other_figure"
+          ]
+        }
+      ]
+    }
+  ],
+  "round3": {
+    "title": "With Subtext",
+    "rate": 1.15,
+    "help": true,
+    "choose": "Pick the variant whose focus features have the higher mean lift in the twin after rounds 1 and 2; on a tie pick r3a.",
+    "variants": [
+      {
+        "id": "r3a",
+        "focus": [
+          "number",
+          "correction"
+        ],
+        "lines": [
+          {
+            "id": "r3a-1",
+            "speaker": "avery",
+            "text": "Ms. Vale needs the invoices by the thirtieth.",
+            "expect": [
+              "name",
+              "deadline"
+            ],
+            "terms": [
+              "Invoice"
+            ]
+          },
+          {
+            "id": "r3a-2",
+            "speaker": "rin",
+            "text": "We're in room 4B. Sorry, 4D.",
+            "expect": [
+              "correction"
+            ]
+          },
+          {
+            "id": "r3a-3",
+            "speaker": "vale",
+            "text": "The team grew from five to twelve people.",
+            "expect": [
+              "number"
+            ]
+          },
+          {
+            "id": "r3a-4",
+            "speaker": "avery",
+            "text": "Rin, the ballpark is three weeks, not two.",
+            "expect": [
+              "correction",
+              "name"
+            ],
+            "terms": [
+              "Ballpark"
+            ]
+          },
+          {
+            "id": "r3a-5",
+            "speaker": "vale",
+            "text": "We can go ahead as long as the SLA stays at ninety-nine percent.",
+            "expect": [
+              "condition",
+              "number"
+            ],
+            "terms": [
+              "SLA"
+            ]
+          },
+          {
+            "id": "r3a-6",
+            "speaker": "avery",
+            "text": "{name}, can you take notes on Thursday? Actually, make that Friday.",
+            "expect": [
+              "correction",
+              "question_to_me",
+              "request"
+            ],
+            "addressed": true,
+            "replies": [
+              "Sure, Friday works.",
+              "Can someone else take them?"
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "r3a-q1",
+            "target": "r3a-2",
+            "question": "Which room are we in?",
+            "options": [
+              "4B",
+              "4D",
+              "4E"
+            ],
+            "answer": 1,
+            "accept": {
+              "labels": [
+                "4D"
+              ]
+            },
+            "errors": [
+              "kept_old_value",
+              null,
+              "other_figure"
+            ]
+          },
+          {
+            "id": "r3a-q2",
+            "target": "r3a-6",
+            "question": "When should you take notes?",
+            "options": [
+              "Thursday",
+              "Friday",
+              "Monday"
+            ],
+            "answer": 1,
+            "accept": {
+              "words": [
+                "friday"
+              ]
+            },
+            "errors": [
+              "kept_old_value",
+              null,
+              "other_figure"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "r3b",
+        "focus": [
+          "unknown_word",
+          "condition"
+        ],
+        "lines": [
+          {
+            "id": "r3b-1",
+            "speaker": "avery",
+            "text": "Let's take the pricing question offline.",
+            "expect": [],
+            "terms": [
+              "Take offline"
+            ]
+          },
+          {
+            "id": "r3b-2",
+            "speaker": "vale",
+            "text": "We won't renew unless the SLA stays above ninety-nine percent.",
+            "expect": [
+              "condition",
+              "number"
+            ],
+            "terms": [
+              "SLA"
+            ]
+          },
+          {
+            "id": "r3b-3",
+            "speaker": "rin",
+            "text": "I'll loop in the stakeholders before the readout.",
+            "expect": [],
+            "terms": [
+              "Loop in",
+              "Stakeholder",
+              "Readout"
+            ]
+          },
+          {
+            "id": "r3b-4",
+            "speaker": "avery",
+            "text": "Rin, please don't deploy until the hotfix is reviewed.",
+            "expect": [
+              "request",
+              "name",
+              "condition"
+            ],
+            "terms": [
+              "Deploy",
+              "Hotfix"
+            ]
+          },
+          {
+            "id": "r3b-5",
+            "speaker": "vale",
+            "text": "The deliverable is a one-page brief, not a deck.",
+            "expect": [
+              "condition",
+              "number"
+            ],
+            "terms": [
+              "Deliverable",
+              "Deck"
+            ]
+          },
+          {
+            "id": "r3b-6",
+            "speaker": "avery",
+            "text": "{name}, could you share the action items by end of day?",
+            "expect": [
+              "question_to_me",
+              "request",
+              "deadline"
+            ],
+            "terms": [
+              "Action item"
+            ],
+            "addressed": true,
+            "replies": [
+              "Yes, by end of day.",
+              "Can I send them tomorrow?"
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "id": "r3b-q1",
+            "target": "r3b-4",
+            "question": "What has to happen before anything is deployed?",
+            "options": [
+              "The hotfix is reviewed",
+              "The stakeholders join",
+              "The readout ends"
+            ],
+            "answer": 0,
+            "accept": {
+              "words": [
+                "hotfix",
+                "reviewed"
+              ]
+            },
+            "errors": [
+              null,
+              "other_condition",
+              "other_condition"
+            ]
+          },
+          {
+            "id": "r3b-q2",
+            "target": "r3b-6",
+            "question": "What should you share by end of day?",
+            "options": [
+              "The action items",
+              "The deck",
+              "The brief"
+            ],
+            "answer": 0,
+            "accept": {
+              "words": [
+                "action items",
+                "action item"
+              ]
+            },
+            "errors": [
+              null,
+              "other_item",
+              "other_item"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{"id": "independent-ja-01", "text": "田中さん、すみませんが、明日の朝までに議事録を送っていただけますか", "lang": "ja", "pins": [{"kind": "request"}, {"kind": "name"}, {"kind": "deadline", "due": "2026-11-22"}]}
+{"id": "independent-ja-02", "text": "えーと、佐藤さん、来週の水曜までに見積もりを出してもらえると助かります", "lang": "ja", "pins": [{"kind": "request"}, {"kind": "name"}, {"kind": "deadline", "due": "2026-11-25"}]}
+{"id": "independent-ja-03", "text": "鈴木さん、この件、金曜の午前中までに確認お願いできますか", "lang": "ja", "pins": [{"kind": "request"}, {"kind": "name"}, {"kind": "question_to_me"}, {"kind": "deadline", "due": "2026-11-27"}]}
+{"id": "independent-ja-04", "text": "今週中に全員アンケートに回答しておいてください", "lang": "ja", "pins": [{"kind": "request"}, {"kind": "deadline"}]}
+{"id": "independent-ja-05", "text": "請求書は十日までに経理に回してください", "lang": "ja", "pins": [{"kind": "request"}, {"kind": "deadline", "due": "2026-12-10"}]}
+{"id": "independent-ja-06", "text": "提出期限は来月の五日です", "lang": "ja", "pins": [{"kind": "deadline", "due": "2026-12-05"}]}
+{"id": "independent-ja-07", "text": "年内に契約をまとめる必要があります", "lang": "ja", "pins": [{"kind": "deadline", "due": "2026-12-31"}]}
+{"id": "independent-ja-08", "text": "会場は二百名まで入れます", "lang": "ja", "pins": [{"kind": "number", "numbers": [200]}]}
+{"id": "independent-ja-09", "text": "売上は前年より十五パーセント伸びました", "lang": "ja", "pins": [{"kind": "number", "numbers": [0.15]}]}
+{"id": "independent-ja-10", "text": "開発費は三千五百万円かかる見込みです", "lang": "ja", "pins": [{"kind": "number", "numbers": [35000000]}]}
+{"id": "independent-ja-11", "text": "応答時間が1.5秒から0.8秒に短くなりました", "lang": "ja", "pins": [{"kind": "number", "numbers": [1.5, 0.8]}]}
+{"id": "independent-ja-12", "text": "参加者は全部で四十二人でした", "lang": "ja", "pins": [{"kind": "number", "numbers": [42]}]}
+{"id": "independent-ja-13", "text": "部長の承認が下りたら発注します", "lang": "ja", "pins": [{"kind": "condition"}]}
+{"id": "independent-ja-14", "text": "雨が降らない限り、屋外で実施します", "lang": "ja", "pins": [{"kind": "condition"}]}
+{"id": "independent-ja-15", "text": "先方の返事次第で、日程を決めます", "lang": "ja", "pins": [{"kind": "condition"}]}
+{"id": "independent-ja-16", "text": "在庫がある場合のみ、当日発送できます", "lang": "ja", "pins": [{"kind": "condition"}]}
+{"id": "independent-ja-17", "text": "テストが通らなければリリースしません", "lang": "ja", "pins": [{"kind": "condition", "negated": true}]}
+{"id": "independent-ja-18", "text": "この資料は社外に出さないでください", "lang": "ja", "pins": [{"kind": "condition", "negated": true}]}
+{"id": "independent-ja-19", "text": "今回は懇親会はやりません", "lang": "ja", "pins": [{"kind": "condition", "negated": true}]}
+{"id": "independent-ja-20", "text": "その日は私は参加できません", "lang": "ja", "pins": [{"kind": "condition", "negated": true}]}
+{"id": "independent-ja-21", "text": "すみません、間違えました、会議は三時ではなく四時からです", "lang": "ja", "pins": [{"kind": "correction"}]}
+{"id": "independent-ja-22", "text": "あ、違う、金曜じゃなくて木曜です", "lang": "ja", "pins": [{"kind": "correction"}]}
+{"id": "independent-ja-23", "text": "失礼しました、正しくは五十部です", "lang": "ja", "pins": [{"kind": "correction", "numbers": [50]}]}
+{"id": "independent-ja-24", "text": "言い直します、担当は田中さんではなく佐藤さんです", "lang": "ja", "pins": [{"kind": "correction"}, {"kind": "name"}, {"kind": "name"}]}
+{"id": "independent-ja-25", "text": "さっきの金額ですが、十二万ではなく二十万でした", "lang": "ja", "pins": [{"kind": "correction"}]}
+{"id": "independent-ja-26", "text": "鈴木さんはこの案についてどう思われますか", "lang": "ja", "pins": [{"kind": "name"}, {"kind": "question_to_me"}]}
+{"id": "independent-ja-27", "text": "鈴木さん、スケジュール的に大丈夫そうですか", "lang": "ja", "pins": [{"kind": "name"}, {"kind": "question_to_me"}]}
+{"id": "independent-ja-28", "text": "鈴木さんの意見も聞かせてもらえますか", "lang": "ja", "pins": [{"kind": "name"}, {"kind": "question_to_me"}, {"kind": "request"}]}
+{"id": "independent-ja-29", "text": "高橋さんが来週から加わります", "lang": "ja", "pins": [{"kind": "name"}]}
+{"id": "independent-ja-30", "text": "小林先生にも確認を取っておきます", "lang": "ja", "pins": [{"kind": "name"}]}
+{"id": "independent-ja-31", "text": "山口課長には私から伝えます", "lang": "ja", "pins": [{"kind": "name"}]}
+{"id": "independent-ja-32", "text": "渡辺が資料を用意します", "lang": "ja", "pins": []}
+{"id": "independent-ja-33", "text": "田中さんと佐藤さんで分担してください", "lang": "ja", "pins": [{"kind": "request"}, {"kind": "name"}, {"kind": "name"}]}
+{"id": "independent-ja-34", "text": "では、そろそろ始めましょうか", "lang": "ja", "pins": []}
+{"id": "independent-ja-35", "text": "今日はお集まりいただきありがとうございます", "lang": "ja", "pins": []}
+{"id": "independent-ja-36", "text": "ちなみに、次回もこの部屋です", "lang": "ja", "pins": []}
+{"id": "independent-ja-37", "text": "やっぱり対面のほうが話しやすいですね", "lang": "ja", "pins": []}
+{"id": "independent-ja-38", "text": "第三会議室は二階にあります", "lang": "ja", "pins": []}
+{"id": "independent-ja-39", "text": "先週の金曜に納品が終わりました", "lang": "ja", "pins": []}
+{"id": "independent-ja-40", "text": "いや、それはいい考えだと思います", "lang": "ja", "pins": []}
+{"id": "independent-ja-41", "text": "聞こえますか", "lang": "ja", "pins": []}
+{"id": "independent-ja-42", "text": "もし可能であれば、スライドを事前に送ってもらえますか", "lang": "ja", "pins": [{"kind": "request"}]}
+{"id": "independent-ja-43", "text": "誰か、プロジェクターの設定をお願いできますか", "lang": "ja", "pins": [{"kind": "request"}]}
+{"id": "independent-ja-44", "text": "悪いんだけど、これコピー取っといてくれる？", "lang": "ja", "pins": [{"kind": "request"}]}
+{"id": "independent-ja-45", "text": "修正版は今日の夕方までにお送りします", "lang": "ja", "pins": [{"kind": "deadline", "due": "2026-11-21"}]}
+{"id": "independent-ja-46", "text": "予算が余れば、追加で二台購入します", "lang": "ja", "pins": [{"kind": "condition"}, {"kind": "number", "numbers": [2]}]}
+{"id": "independent-ja-47", "text": "見積もりは三社から取ってください", "lang": "ja", "pins": [{"kind": "request"}, {"kind": "number", "numbers": [3]}]}
+{"id": "independent-ja-48", "text": "締め切りを過ぎたものは受け付けません", "lang": "ja", "pins": [{"kind": "condition", "negated": true}]}
+{"id": "independent-ja-49", "text": "佐藤さん、月末までに契約書のドラフトを作って、法務に回してもらえますか", "lang": "ja", "pins": [{"kind": "request"}, {"kind": "name"}, {"kind": "deadline", "due": "2026-11-30"}]}
+{"id": "independent-ja-50", "text": "以上です、お疲れさまでした", "lang": "ja", "pins": []}

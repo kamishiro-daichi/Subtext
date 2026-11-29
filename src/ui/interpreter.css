@@ -1,0 +1,94 @@
+/* Interpreter: said lines and their translation above the waterline, replies below it. */
+.interpreter { flex: 1; display: flex; flex-direction: column; min-height: 0; padding: 0; max-width: none; width: 100%; margin: 0; background: var(--surface); }
+.interpreter-bar { display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); padding-block: var(--space-2); border: 0; }
+.interpreter-bar .session-state { font-size: var(--t-meta); }
+.interpreter:not([data-state="stopped"]) .session-state::before {
+  content: ''; display: inline-block; width: .625rem; height: .625rem;
+  margin-inline-end: var(--space-2); background: var(--pen); border-radius: 50%;
+}
+.interpreter-end { min-height: 44px; padding-inline: var(--space-5); border-radius: var(--radius-pill); }
+.interpreter-feed { flex: 1 1 0; min-height: 8rem; overflow: auto; display: grid; align-content: end; gap: var(--space-5); padding-block: var(--space-2) var(--space-4); }
+.interpreter-feed p { margin: 0; overflow-wrap: anywhere; }
+.interpreter-waiting, .interpreter-interim { color: var(--quiet); }
+.interpreter-interim:empty { display: none; }
+.interpreter-turn { display: grid; gap: var(--space-1); }
+.turn-said { color: var(--quiet); font-size: var(--t-body); }
+.turn-meaning { font-size: var(--t-title); font-weight: 700; line-height: 1.3; }
+.turn-meaning[data-state="pending"], .turn-meaning[data-state="none"] { color: var(--quiet); font-size: var(--t-meta); font-weight: 400; }
+/* Older turns step back so the newest translation is the one thing to read. */
+.interpreter-turn:not(:last-of-type) .turn-meaning[data-state="done"] { font-size: var(--t-pin); font-weight: 400; }
+.interpreter > .line { flex: none; }
+.interpreter-replies { flex: none; padding-block: var(--space-2) max(var(--space-4), env(safe-area-inset-bottom)); max-height: 52dvh; overflow: auto; }
+.interpreter-heading { font-size: var(--t-meta); color: var(--mist); }
+.interpreter-reply-list { display: grid; margin-block-start: var(--space-2); }
+.interpreter-reply {
+  display: grid; grid-template-columns: 4.5rem minmax(0, 1fr); column-gap: var(--space-3); row-gap: var(--space-1);
+  align-items: baseline; align-content: start; text-align: start; padding: var(--space-3) 0; min-height: 56px;
+  background: none; color: var(--on-deep); border: 0; border-bottom: 1px solid var(--deep-2); font: inherit;
+}
+.interpreter-reply:hover { background: var(--deep-2); }
+.reply-kind { color: var(--mist); font-size: var(--t-meta); font-weight: 700; }
+.reply-say { font-size: var(--t-pin); font-weight: 700; line-height: 1.25; }
+.reply-means { grid-column: 2; color: var(--mist); font-size: var(--t-meta); }
+.interpreter-note { margin-block-start: var(--space-3); color: var(--mist); font-size: var(--t-meta); }
+/* In the start sheet the note sits on the light paper, where the pale mist of the dark panel cannot be read. */
+dialog .interpreter-note { color: var(--quiet); }
+.interpreter-show {
+  width: 100vw; max-width: none; height: 100dvh; max-height: none; margin: 0; border: 0; padding: var(--space-8) var(--gutter);
+  background: var(--marker); color: var(--ink);
+}
+.interpreter-show[open] { display: grid; align-content: center; gap: var(--space-5); }
+.interpreter-show p { margin: 0; }
+.show-title { font-size: var(--t-meta); }
+.show-say { font-size: var(--t-hero); font-weight: 700; line-height: 1.08; overflow-wrap: anywhere; }
+.show-means { font-size: var(--t-pin); }
+.show-close { justify-self: start; min-height: 56px; padding-inline: var(--space-8); border-radius: var(--radius-pill); background: var(--ink); color: var(--surface); border-color: var(--ink); }
+@media (min-width: 60rem) {
+  .interpreter-reply-list { grid-template-columns: 1fr 1fr; column-gap: var(--space-8); }
+}
+.interpreter-setup { display: grid; gap: var(--space-4); }
+.interpreter-setup .setup-languages { display: flex; flex-wrap: wrap; gap: var(--space-4) var(--space-8); }
+.interpreter-again { justify-self: start; min-height: 56px; padding-inline: var(--space-6); border-radius: var(--radius-pill); }
+.interpreter-code { color: var(--quiet); font-size: var(--t-meta); }
+.turn-said[data-state="pending"] { font-size: var(--t-meta); }
+.interpreter[data-speaking="true"] .session-state::before { outline: 3px solid var(--pen); outline-offset: 2px; }
+/* What the replies are for, the usual meaning of an expression, and the box for the user's own words. */
+.interpreter-heading { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--space-1) var(--space-3); }
+.interpreter-for { min-width: 0; flex: 1 1 12rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--mist); font-weight: 400; }
+.turn-hint { color: var(--quiet); font-size: var(--t-meta); }
+.interpreter-turn:not(:last-of-type) .turn-hint { display: none; }
+.interpreter-compose, .interpreter-type, .interpreter-deck, .interpreter-sofar { margin-block-start: var(--space-3); }
+.interpreter-compose summary, .interpreter-type summary, .interpreter-deck summary, .interpreter-sofar summary { display: flex; align-items: center; min-height: 44px; color: var(--mist); font-size: var(--t-meta); font-weight: 700; cursor: pointer; }
+.interpreter-compose summary::before, .interpreter-type summary::before, .interpreter-deck summary::before, .interpreter-sofar summary::before { content: '+'; margin-inline-end: var(--space-2); font-weight: 700; }
+.interpreter-compose[open] summary::before, .interpreter-type[open] summary::before, .interpreter-deck[open] summary::before, .interpreter-sofar[open] summary::before { content: '\2212'; }
+.interpreter-compose[open], .interpreter-type[open] { display: grid; gap: var(--space-3); }
+.interpreter-compose textarea, .interpreter-type textarea { color: var(--ink); }
+.interpreter-compose .button, .interpreter-type .button { justify-self: start; min-height: 48px; padding-inline: var(--space-6); border-radius: var(--radius-pill); }
+.interpreter-status { display: grid; gap: var(--space-1); margin: 0; padding: 0; list-style: none; }
+.interpreter-keep-empty { color: var(--mist); font-size: var(--t-meta); }
+.interpreter-deck-list { display: grid; }
+.interpreter-card {
+  display: grid; row-gap: var(--space-1); text-align: start; padding: var(--space-3) 0; min-height: 56px;
+  background: none; color: var(--on-deep); border: 0; border-bottom: 1px solid var(--deep-2); font: inherit;
+}
+.interpreter-card:hover { background: var(--deep-2); }
+.interpreter-card .reply-means { grid-column: 1; }
+.interpreter-sofar-list { margin: 0; padding-inline-start: var(--space-4); color: var(--on-deep); }
+.is-provisional { opacity: 0.6; }
+
+/* Watch mode: the list keeps its places, and the listener chooses how many and where. */
+.interpreter-word { min-height: 44px; padding-inline: var(--space-4); border-radius: var(--radius-pill); font-size: var(--t-meta); }
+/* The word window is on the light sheet, so its rows use dark text, not the white of the dark panel. */
+.interpreter-words .interpreter-reply { grid-template-columns: minmax(0, 1fr); color: var(--ink); border-bottom-color: var(--ink); }
+.interpreter-words .interpreter-reply:hover { background: none; text-decoration: underline; }
+.interpreter-slot-empty { min-height: 56px; border-bottom: 1px solid var(--deep-2); }
+.interpreter-display { margin-block-start: var(--space-3); }
+.interpreter-display summary { display: flex; align-items: center; min-height: 44px; color: var(--mist); font-size: var(--t-meta); font-weight: 700; cursor: pointer; }
+.interpreter-display[open] { display: grid; gap: var(--space-3); }
+.interpreter-display select { min-height: 44px; }
+.interpreter-words-body { display: grid; gap: var(--space-2); }
+.interpreter-words-back { justify-self: start; min-height: 44px; padding-inline: var(--space-5); border-radius: var(--radius-pill); }
+.interpreter[data-keep-position="above"] > .interpreter-bar { order: 0; }
+.interpreter[data-keep-position="above"] > .interpreter-replies { order: 1; }
+.interpreter[data-keep-position="above"] > .line { order: 2; }
+.interpreter[data-keep-position="above"] > .interpreter-feed { order: 3; }

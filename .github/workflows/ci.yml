@@ -1,0 +1,43 @@
+name: Verify
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - run: npm test
+      - run: npm run check:english
+      - run: npm run check:tokens
+      - run: npx playwright install --with-deps chromium
+      - run: npm run e2e
+      - name: Measure desktop and phone live ledger density
+        run: node tools/check-live-layout.mjs
+      - name: Check authored precision and evaluation tables
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          baseline_path=data/eval/precision-baseline.json
+          if [ -n "$BASE_SHA" ] && git cat-file -e "$BASE_SHA:$baseline_path" 2>/dev/null; then
+            baseline="$RUNNER_TEMP/subtext-base-precision.json"
+            git show "$BASE_SHA:$baseline_path" > "$baseline"
+            npm run evaluate:check -- --baseline "$baseline"
+          else
+            npm run evaluate:check
+          fi

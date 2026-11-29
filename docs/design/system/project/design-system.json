@@ -1,0 +1,19 @@
+{
+  "v": 3,
+  "layout": "files",
+  "createdOnFiles": { "v": 1, "at": "2026-11-25T03:30:00Z" },
+  "title": "Subtext",
+  "namespace": "Subtext",
+  "libraries": [],
+  "sections": {},
+  "groups": [],
+  "assetGroups": {},
+  "blobs": {},
+  "docs": { "readme": "project/README.md", "sections": [] },
+  "lastChange": {
+    "by": "Sa",
+    "at": "2026-11-25T03:30:00Z",
+    "via": "GitHub · kamishiro-daichi/Subtext@2f3acee",
+    "note": "Created from the repository: colour and type tokens from src/style.css, spacing and radius consolidated from the stylesheets, eight components as static renditions."
+  }
+}

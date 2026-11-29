@@ -1,0 +1,186 @@
+WEBVTT
+
+1
+00:00:00.700 --> 00:00:02.165
+You hear every word.
+
+2
+00:00:05.100 --> 00:00:07.188
+But the next question is already here.
+
+3
+00:00:10.200 --> 00:00:11.585
+You miss what they meant.
+
+4
+00:00:11.585 --> 00:00:13.613
+And the moment to answer is gone.
+
+5
+00:00:17.800 --> 00:00:21.113
+This is Subtext. It helps you follow a conversation.
+
+6
+00:00:21.400 --> 00:00:23.558
+It puts what they said in plain words.
+
+7
+00:00:24.600 --> 00:00:26.912
+It tells you what a phrase usually means.
+
+8
+00:00:27.800 --> 00:00:29.358
+And it gives you answers to say.
+
+9
+00:00:29.358 --> 00:00:30.970
+while they are still talking.
+
+10
+00:00:31.400 --> 00:00:34.523
+Made for anyone who finds fast conversation hard.
+
+11
+00:00:34.523 --> 00:00:36.763
+especially in a second language.
+
+12
+00:00:38.400 --> 00:00:41.559
+“Could you send me the draft by Friday at 3 pm?”
+
+13
+00:00:43.267 --> 00:00:46.109
+In a blink. it reads the line: a request.
+
+14
+00:00:46.109 --> 00:00:47.834
+Remember Friday. 3 pm.
+
+15
+00:00:48.234 --> 00:00:50.283
+Then Gemini Nano. on your device.
+
+16
+00:00:50.283 --> 00:00:51.712
+puts it in plain words.
+
+17
+00:00:51.712 --> 00:00:53.403
+Every number is checked.
+
+18
+00:00:53.803 --> 00:00:55.822
+Tap a reply to show it. or say it.
+
+19
+00:00:55.822 --> 00:00:57.745
+This one checks the deadline.
+
+20
+00:00:59.433 --> 00:01:02.065
+“Do you mind if we eat at 7:30 tonight?”
+
+21
+00:01:03.767 --> 00:01:06.932
+A polite question that is easy to answer backwards.
+
+22
+00:01:07.332 --> 00:01:10.116
+If you do not mind. the English answer is “No”.
+
+23
+00:01:10.116 --> 00:01:11.383
+The reply says so.
+
+24
+00:01:11.783 --> 00:01:14.093
+Show it. The answer cannot be misread.
+
+25
+00:01:15.367 --> 00:01:19.154
+“Let’s meet at 3 pm. Actually. make it 3:30.”
+
+26
+00:01:20.867 --> 00:01:23.370
+The time changed in the middle of the sentence.
+
+27
+00:01:23.770 --> 00:01:26.914
+Subtext keeps the new time. and the one it replaced.
+
+28
+00:01:27.314 --> 00:01:29.906
+Ask them to confirm before you plan your day.
+
+29
+00:01:31.700 --> 00:01:34.869
+A lecture. The room has changed. and the speaker moves on.
+
+30
+00:01:35.319 --> 00:01:38.967
+Subtext keeps what is easy to lose: a place. a time. a not.
+
+31
+00:01:39.417 --> 00:01:42.340
+Each item stays where it is while the talk goes on.
+
+32
+00:01:42.790 --> 00:01:44.649
+Missed a word? Press. What word?
+
+33
+00:01:45.099 --> 00:01:48.241
+The words from the last few seconds come back. newest first.
+
+34
+00:01:48.691 --> 00:01:52.717
+Tap one. If the notebook has no meaning. you get the question to ask.
+
+35
+00:01:53.167 --> 00:01:56.559
+Nothing is stored. The words are gone after thirty seconds.
+
+36
+00:01:56.853 --> 00:01:59.286
+Everything they say stays on this computer:
+
+37
+00:01:59.286 --> 00:02:01.692
+the speech. the notes. and the replies.
+
+38
+00:02:05.153 --> 00:02:07.120
+Firebase AI Logic runs Gemini
+
+39
+00:02:07.120 --> 00:02:08.952
+Nano right in your browser.
+
+40
+00:02:08.952 --> 00:02:10.987
+The app checks every number it
+
+41
+00:02:10.987 --> 00:02:13.221
+returns against what was said.
+
+42
+00:02:13.753 --> 00:02:16.521
+Cloud AI is off by default. and one Remote
+
+43
+00:02:16.521 --> 00:02:19.158
+Config switch turns it off for everyone.
+
+44
+00:02:19.158 --> 00:02:21.664
+App Check protects the app’s calls.
+
+45
+00:02:25.220 --> 00:02:30.169
+Speech in these scenes is scripted. The interface. the rules and the checks are real.
+
+46
+00:02:30.669 --> 00:02:34.442
+Open it. choose Follow a conversation. and type any line you heard.
+

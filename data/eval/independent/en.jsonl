@@ -1,0 +1,50 @@
+{"id": "independent-en-01", "text": "Rin, would you mind pulling the latest numbers before the stand-up tomorrow?", "lang": "en", "pins": [{"kind": "request"}, {"kind": "name"}, {"kind": "deadline", "due": "2026-11-22"}]}
+{"id": "independent-en-02", "text": "It'd be great if you could update the wiki page when you get a chance", "lang": "en", "pins": [{"kind": "request"}]}
+{"id": "independent-en-03", "text": "Mika, are you okay to present the roadmap on Thursday?", "lang": "en", "pins": [{"kind": "name"}, {"kind": "question_to_me"}]}
+{"id": "independent-en-04", "text": "We need the signed contract back by the third of December", "lang": "en", "pins": [{"kind": "deadline", "due": "2026-12-03"}]}
+{"id": "independent-en-05", "text": "Let's aim to wrap up testing by end of day Wednesday", "lang": "en", "pins": [{"kind": "deadline", "due": "2026-11-25"}]}
+{"id": "independent-en-06", "text": "The venue holds three hundred people", "lang": "en", "pins": [{"kind": "number", "numbers": [300]}]}
+{"id": "independent-en-07", "text": "We're about forty thousand dollars over budget", "lang": "en", "pins": [{"kind": "number", "numbers": [40000]}]}
+{"id": "independent-en-08", "text": "Conversion went up from two percent to three point five percent", "lang": "en", "pins": [{"kind": "number", "numbers": [0.02, 0.035]}]}
+{"id": "independent-en-09", "text": "Avery, please don't share the draft outside the team yet", "lang": "en", "pins": [{"kind": "name"}, {"kind": "condition", "negated": true}]}
+{"id": "independent-en-10", "text": "Wait, no, the demo is on Tuesday, not Monday", "lang": "en", "pins": [{"kind": "correction"}]}
+{"id": "independent-en-11", "text": "Sorry, I meant sixty seats, not sixteen", "lang": "en", "pins": [{"kind": "correction"}]}
+{"id": "independent-en-12", "text": "We can go ahead as long as security signs off", "lang": "en", "pins": [{"kind": "condition"}]}
+{"id": "independent-en-13", "text": "Provided the client agrees, we'll start in January", "lang": "en", "pins": [{"kind": "condition"}]}
+{"id": "independent-en-14", "text": "Assuming the budget gets approved, we'll hire two contractors", "lang": "en", "pins": [{"kind": "condition"}, {"kind": "number", "numbers": [2]}]}
+{"id": "independent-en-15", "text": "We never deploy on Fridays", "lang": "en", "pins": [{"kind": "condition", "negated": true}]}
+{"id": "independent-en-16", "text": "I can't make the review on Monday", "lang": "en", "pins": [{"kind": "condition", "negated": true}]}
+{"id": "independent-en-17", "text": "Dr. Okafor will join us for the second half", "lang": "en", "pins": [{"kind": "name"}]}
+{"id": "independent-en-18", "text": "Professor Lind asked about the dataset", "lang": "en", "pins": [{"kind": "name"}]}
+{"id": "independent-en-19", "text": "By the way, lunch is on the second floor", "lang": "en", "pins": []}
+{"id": "independent-en-20", "text": "I mean, it's not a big deal", "lang": "en", "pins": []}
+{"id": "independent-en-21", "text": "Actually, that works for me", "lang": "en", "pins": []}
+{"id": "independent-en-22", "text": "Sorry I'm late, the train was delayed", "lang": "en", "pins": []}
+{"id": "independent-en-23", "text": "If you ask me, the old design was cleaner", "lang": "en", "pins": []}
+{"id": "independent-en-24", "text": "Could everyone send me their slides by noon on Friday?", "lang": "en", "pins": [{"kind": "request"}, {"kind": "deadline", "due": "2026-11-27"}]}
+{"id": "independent-en-25", "text": "Mika, can you take notes today?", "lang": "en", "pins": [{"kind": "request"}, {"kind": "name"}, {"kind": "question_to_me"}]}
+{"id": "independent-en-26", "text": "What's your take on the pricing, Mika?", "lang": "en", "pins": [{"kind": "name"}, {"kind": "question_to_me"}]}
+{"id": "independent-en-27", "text": "Mika, any concerns about the timeline?", "lang": "en", "pins": [{"kind": "name"}, {"kind": "question_to_me"}]}
+{"id": "independent-en-28", "text": "Rin and Avery will handle the onboarding", "lang": "en", "pins": [{"kind": "name"}, {"kind": "name"}]}
+{"id": "independent-en-29", "text": "The report is due first thing Monday morning", "lang": "en", "pins": [{"kind": "deadline", "due": "2026-11-23"}]}
+{"id": "independent-en-30", "text": "Please get the invoices to finance no later than the thirtieth", "lang": "en", "pins": [{"kind": "request"}, {"kind": "deadline", "due": "2026-11-30"}]}
+{"id": "independent-en-31", "text": "We have until next Friday to respond", "lang": "en", "pins": [{"kind": "deadline", "due": "2026-11-27"}]}
+{"id": "independent-en-32", "text": "Make it the fifteenth instead", "lang": "en", "pins": [{"kind": "correction"}]}
+{"id": "independent-en-33", "text": "Correction, the budget is eighty thousand", "lang": "en", "pins": [{"kind": "correction", "numbers": [80000]}]}
+{"id": "independent-en-34", "text": "Let me rephrase, we need two more reviewers, not three", "lang": "en", "pins": [{"kind": "correction"}]}
+{"id": "independent-en-35", "text": "Unless anyone objects, I'll send it out this afternoon", "lang": "en", "pins": [{"kind": "condition"}]}
+{"id": "independent-en-36", "text": "Don't forget to submit your timesheets", "lang": "en", "pins": [{"kind": "request"}]}
+{"id": "independent-en-37", "text": "I need someone to review the pull request before lunch", "lang": "en", "pins": [{"kind": "request"}, {"kind": "deadline"}]}
+{"id": "independent-en-38", "text": "Can you hear me okay?", "lang": "en", "pins": []}
+{"id": "independent-en-39", "text": "Thanks, that's all from my side", "lang": "en", "pins": []}
+{"id": "independent-en-40", "text": "We shipped version two last week", "lang": "en", "pins": []}
+{"id": "independent-en-41", "text": "Three of the five servers are back online", "lang": "en", "pins": [{"kind": "number", "numbers": [3, 5]}]}
+{"id": "independent-en-42", "text": "It took one and a half hours to restore the backup", "lang": "en", "pins": [{"kind": "number", "numbers": [1.5]}]}
+{"id": "independent-en-43", "text": "The response time dropped to 200 milliseconds", "lang": "en", "pins": [{"kind": "number", "numbers": [200]}]}
+{"id": "independent-en-44", "text": "Ms. Delgado, could you walk us through the contract?", "lang": "en", "pins": [{"kind": "request"}, {"kind": "name"}]}
+{"id": "independent-en-45", "text": "Avery, could you send the summary to Rin by tomorrow morning?", "lang": "en", "pins": [{"kind": "request"}, {"kind": "name"}, {"kind": "name"}, {"kind": "deadline", "due": "2026-11-22"}]}
+{"id": "independent-en-46", "text": "We're not going to make the December deadline", "lang": "en", "pins": [{"kind": "condition", "negated": true}]}
+{"id": "independent-en-47", "text": "If the refund is over five hundred dollars, a manager has to approve it", "lang": "en", "pins": [{"kind": "condition"}, {"kind": "number", "numbers": [500]}]}
+{"id": "independent-en-48", "text": "Hold off on merging until QA gives the green light", "lang": "en", "pins": [{"kind": "condition"}]}
+{"id": "independent-en-49", "text": "Could you loop in legal and circle back by EOW?", "lang": "en", "pins": [{"kind": "request"}, {"kind": "deadline"}]}
+{"id": "independent-en-50", "text": "Great, see you all next week", "lang": "en", "pins": []}
