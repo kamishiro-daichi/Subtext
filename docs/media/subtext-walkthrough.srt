@@ -1,0 +1,60 @@
+1
+00:00:00,700 --> 00:00:05,956
+Subtext helps you follow a fast conversation, and keeps what matters on your own device.
+
+2
+00:00:07,806 --> 00:00:13,979
+This is the live app. Times, money and polite phrases, as people say them. It needs no account.
+
+3
+00:00:14,390 --> 00:00:18,863
+I set a fictional name, Sam, so the app can tell when a line is meant for me.
+
+4
+00:00:19,272 --> 00:00:28,838
+Before it listens, it says where each step happens. Listening, meaning and replies stay on this device, and you tell the other person you are using an app.
+
+5
+00:00:29,253 --> 00:00:37,547
+A note on this recording. I could not speak aloud while filming, so the speech is scripted. The app, its rules and the keep list are real.
+
+6
+00:00:37,960 --> 00:00:42,594
+As lines arrive, the app keeps the ones that matter: who does what, and how much.
+
+7
+00:00:43,005 --> 00:00:47,909
+Dinner costs twenty-five dollars. The amount is kept exactly as it was said.
+
+8
+00:00:48,317 --> 00:00:51,961
+A line that names you is marked, so you do not miss a request.
+
+9
+00:00:52,374 --> 00:01:01,139
+Then a correction. The old time stays, struck through, beside the new one: seven, then seven thirty. Rules found this. No model was needed.
+
+10
+00:01:01,553 --> 00:01:08,660
+Later someone says, I'll see if I can make it. Press rewind, and the app explains what that phrase usually means.
+
+11
+00:01:09,067 --> 00:01:13,419
+If it is still unclear, you say so, and the app gives you a question to ask.
+
+12
+00:01:13,826 --> 00:01:20,223
+When you stop, you get a short memo of what was kept. It stays on this device, and you can delete it any time.
+
+13
+00:01:20,631 --> 00:01:27,361
+Read a message works the same way for an email or a chat. Paste the text, and it lists what is asked of you.
+
+14
+00:01:29,273 --> 00:01:44,371
+Here is the hybrid switch. Rules decide what is kept. Gemini Nano, on the device, can rephrase. The cloud is used only for fictional practice lines, after you agree, behind App Check and a switch that turns it off for everyone.
+
+15
+00:01:46,621 --> 00:02:00,126
+This video shows a scripted conversation, because live voice was not tested on a real microphone. Subtext is open source under Apache 2.0, free to run, and served as static files.
+
