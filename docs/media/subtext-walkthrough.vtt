@@ -1,80 +1,149 @@
 WEBVTT
 
-00:00:00.700 --> 00:00:05.956
+00:00:00.400 --> 00:00:05.656
 Subtext helps you follow a fast conversation, and keeps what matters on your own device.
 
-00:00:07.806 --> 00:00:09.271
+00:00:06.806 --> 00:00:08.271
 You hear every word.
 
-00:00:12.206 --> 00:00:14.294
+00:00:11.206 --> 00:00:13.294
 But the next question is already here.
 
-00:00:17.306 --> 00:00:18.691
+00:00:16.306 --> 00:00:17.691
 You miss what they meant.
 
-00:00:18.691 --> 00:00:20.719
+00:00:17.691 --> 00:00:19.719
 And the moment to answer is gone.
 
-00:00:24.906 --> 00:00:28.219
+00:00:23.906 --> 00:00:27.219
 This is Subtext. It helps you follow a conversation.
 
-00:00:28.506 --> 00:00:30.664
+00:00:27.506 --> 00:00:29.664
 It puts what they said in plain words.
 
-00:00:31.706 --> 00:00:34.018
+00:00:30.706 --> 00:00:33.018
 It tells you what a phrase usually means.
 
-00:00:34.906 --> 00:00:36.464
+00:00:33.906 --> 00:00:35.464
 And it gives you answers to say,
 
-00:00:36.464 --> 00:00:38.076
+00:00:35.464 --> 00:00:37.076
 while they are still talking.
 
-00:00:38.506 --> 00:00:41.629
-Made for anyone who finds fast conversation hard,
+00:00:38.306 --> 00:00:41.465
+“Could you send me the draft by Friday at 3 pm?”
 
-00:00:41.629 --> 00:00:43.869
-especially in a second language.
+00:00:43.173 --> 00:00:46.015
+In a blink, it reads the line: a request.
 
-00:00:45.606 --> 00:00:51.779
-This is the live app. Times, money and polite phrases, as people say them. It needs no account.
+00:00:46.015 --> 00:00:47.740
+Remember Friday, 3 pm.
 
-00:00:52.190 --> 00:00:56.663
-I set a fictional name, Sam, so the app can tell when a line is meant for me.
+00:00:48.140 --> 00:00:50.189
+Then Gemini Nano, on your device,
 
-00:00:57.072 --> 00:01:06.638
-Before it listens, it says where each step happens. Listening, meaning and replies stay on this device, and you tell the other person you are using an app.
+00:00:50.189 --> 00:00:51.618
+puts it in plain words.
 
-00:01:07.053 --> 00:01:15.347
-A note on this recording. I could not speak aloud while filming, so the speech is scripted. The app, its rules and the keep list are real.
+00:00:51.618 --> 00:00:53.309
+Every number is checked.
 
-00:01:15.760 --> 00:01:20.394
-As lines arrive, the app keeps the ones that matter: who does what, and how much.
+00:00:53.709 --> 00:00:55.728
+Tap a reply to show it, or say it.
 
-00:01:20.805 --> 00:01:25.709
-Dinner costs twenty-five dollars. The amount is kept exactly as it was said.
+00:00:55.728 --> 00:00:57.036
+This one checks the deadline.
 
-00:01:26.117 --> 00:01:29.761
-A line that names you is marked, so you do not miss a request.
+00:00:58.039 --> 00:00:59.329
+“For here or to go?”
 
-00:01:30.174 --> 00:01:38.939
-Then a correction. The old time stays, struck through, beside the new one: seven, then seven thirty. Rules found this. No model was needed.
+00:01:02.039 --> 00:01:04.442
+Two answers, ready as soon as they ask.
 
-00:01:39.353 --> 00:01:46.460
-Later someone says, I'll see if I can make it. Press rewind, and the app explains what that phrase usually means.
+00:01:04.842 --> 00:01:07.844
+And a note on the phrase: “for here” means eating in.
 
-00:01:46.867 --> 00:01:51.219
-If it is still unclear, you say so, and the app gives you a question to ask.
+00:01:08.244 --> 00:01:09.936
+Tap one. Show the screen, or say it.
 
-00:01:51.626 --> 00:01:58.023
-When you stop, you get a short memo of what was kept. It stays on this device, and you can delete it any time.
+00:01:10.939 --> 00:01:13.571
+“Do you mind if we eat at 7:30 tonight?”
 
-00:01:58.431 --> 00:02:05.161
-Read a message works the same way for an email or a chat. Paste the text, and it lists what is asked of you.
+00:01:15.273 --> 00:01:18.438
+A polite question that is easy to answer backwards.
 
-00:02:07.073 --> 00:02:22.171
-Here is the hybrid switch. Rules decide what is kept. Gemini Nano, on the device, can rephrase. The cloud is used only for fictional practice lines, after you agree, behind App Check and a switch that turns it off for everyone.
+00:01:18.838 --> 00:01:21.622
+If you do not mind, the English answer is “No”.
 
-00:02:24.421 --> 00:02:37.926
-This video shows a scripted conversation, because live voice was not tested on a real microphone. Subtext is open source under Apache 2.0, free to run, and served as static files.
+00:01:21.622 --> 00:01:22.889
+The reply says so.
+
+00:01:23.289 --> 00:01:24.976
+Show it. The answer cannot be misread.
+
+00:01:25.973 --> 00:01:29.760
+“Let’s meet at 3 pm. Actually, make it 3:30.”
+
+00:01:31.473 --> 00:01:33.976
+The time changed in the middle of the sentence.
+
+00:01:34.376 --> 00:01:37.520
+Subtext keeps the new time, and the one it replaced.
+
+00:01:37.920 --> 00:01:39.906
+Ask them to confirm before you plan your day.
+
+00:01:40.906 --> 00:01:43.685
+“…bring it back next week. Does that make sense?”
+
+00:01:45.373 --> 00:01:48.665
+You nodded through a long explanation. Now they check.
+
+00:01:49.065 --> 00:01:51.453
+One reply is always the honest one.
+
+00:01:51.853 --> 00:01:54.536
+Say you did not follow, and ask them to explain again.
+
+00:01:55.539 --> 00:01:57.239
+“I’ll see if I can make it.”
+
+00:01:59.539 --> 00:02:01.728
+A polite maybe. Is it a yes?
+
+00:02:02.239 --> 00:02:04.584
+A note on what the phrase usually means.
+
+00:02:04.584 --> 00:02:06.366
+Never a note on the person.
+
+00:02:06.766 --> 00:02:08.506
+And a question you can ask to find out.
+
+00:02:09.086 --> 00:02:13.849
+This is the live app. Times, money and polite phrases, as people say them.
+
+00:02:14.353 --> 00:02:17.793
+I set a fictional name, Sam, so it knows what is meant for me.
+
+00:02:26.244 --> 00:02:32.463
+A note: I could not speak aloud while filming, so the speech is scripted. The app and its rules are real.
+
+00:02:33.209 --> 00:02:36.480
+As lines arrive, it keeps who does what, and how much.
+
+00:02:37.245 --> 00:02:40.758
+Dinner costs twenty-five dollars, kept exactly as said.
+
+00:02:41.495 --> 00:02:43.359
+A line that names you is marked.
+
+00:02:44.740 --> 00:02:50.945
+Then a correction. The old time stays, struck through, beside the new one. Rules found this, not a model.
+
+00:03:07.346 --> 00:03:13.522
+Read a message works the same way for email or chat. Paste the text, and it lists what is asked.
+
+00:03:14.260 --> 00:03:22.247
+The speech here is scripted. Live voice was not tested on a real microphone. Open source, Apache 2.0.
 
