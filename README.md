@@ -97,6 +97,8 @@ Firebase AI Logic runs Gemini Nano in the browser. The model only rephrases. Rul
 
 ## Try it in three minutes
 
+For what to look at and which lines to type, see the [judge guide](docs/JUDGE_GUIDE.md).
+
 1. Choose **Try a recorded one** for a practice conversation with three fictional speakers. It needs no microphone and no speech pack.
 2. Choose **Follow a conversation** and open **Type what they said**. Type a line you heard, such as `the midterm has been moved to room 204, not the main hall`.
 3. Choose **Read a message**, then **Try an example**.
