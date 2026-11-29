@@ -461,7 +461,7 @@ export function mount(root: HTMLElement): void {
     links.append(language.field, more);
     const about = element('p', 'start-about', `${t.startAbout} `);
     const source = element('a', '', t.startSource);
-    source.href = 'https://github.com/kamishiro-daichi/Firebase_hackathon_with_google';
+    source.href = 'https://github.com/kamishiro-daichi/subtext';
     source.rel = 'noopener';
     about.append(source);
     deep.append(scene.caught, interpret, actions, reason, install, secondary, links, about);
