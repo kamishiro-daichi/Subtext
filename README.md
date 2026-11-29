@@ -4,7 +4,7 @@
 
 Built for the [Firebase Hybrid AI Hackathon](https://firebasehybridaihackathon.devpost.com/). Web (Chrome) app. Open source, Apache-2.0. Live: https://subtext.subtext-hack.workers.dev
 
-![Keep list](docs/images/01-keep-list.png)
+![Subtext start screen](docs/images/02-start.png)
 
 ## What it does
 
@@ -16,6 +16,8 @@ When the speaker says "the midterm has been moved to room 204, not the main hall
 | **Follow a conversation** | Plain-English meaning, replies you can say or show, and a read-back of any time, day or amount using only the words that were said. A correction is read back as the new value beside the old one. |
 | **Read a message** | Paste an email or chat. Subtext lists what it asks of you and explains phrases such as "circle back" in place. |
 | **Try a recorded one** | A practice conversation with three fictional speakers. A judge can use it with no microphone. |
+
+![Keep list](docs/images/01-keep-list.png)
 
 Nothing is counted or scored. In the video and conversation modes nothing is stored: the list lives on the screen.
 
